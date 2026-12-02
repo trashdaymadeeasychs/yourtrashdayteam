@@ -301,15 +301,34 @@
       position: relative;
       padding: clamp(3.5rem, 8vw, 6.5rem) 0 clamp(3rem, 7vw, 5.5rem);
       color: var(--on-navy);
-      background: linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+      /* The dusk curb scene sits behind the hero, fading into navy under the type. */
+      background:
+        linear-gradient(90deg,
+          var(--navy-deep) 0%,
+          oklch(0.19 0.045 260 / .96) 34%,
+          oklch(0.19 0.045 260 / .62) 58%,
+          oklch(0.19 0.045 260 / .28) 100%),
+        url("/assets/images/trash-week/step-1-1600.webp") 70% 60% / cover no-repeat,
+        var(--navy-deep);
     }
     .hero::after {
       content: "";
       position: absolute;
       inset: auto 0 0 0;
-      height: 120px;
-      background: radial-gradient(120% 100% at 50% 100%, oklch(0.62 0.17 150 / .12), transparent 70%);
+      height: 220px;
+      background: linear-gradient(180deg, transparent, var(--navy-deep) 92%);
       pointer-events: none;
+    }
+    @media (max-width: 980px) {
+      .hero {
+        background:
+          linear-gradient(180deg,
+            oklch(0.19 0.045 260 / .55) 0%,
+            oklch(0.19 0.045 260 / .9) 30%,
+            var(--navy-deep) 55%),
+          url("/assets/images/trash-week/step-1-960.webp") 62% 0 / 180% auto no-repeat,
+          var(--navy-deep);
+      }
     }
     .hero-grid {
       position: relative;
@@ -343,12 +362,20 @@
       max-width: 720px;
       margin-bottom: 22px;
       color: var(--heading-light);
-      font-size: clamp(2.75rem, 6.5vw, 5.25rem);
-      line-height: .96;
-      letter-spacing: -0.015em;
+      font-size: clamp(2.75rem, 5.6vw, 4.75rem);
+      line-height: .92;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+    .h1-accent {
+      color: var(--gold);
+      background: linear-gradient(transparent 82%, oklch(0.78 0.14 85 / .28) 82%);
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
     }
     .hero-copy {
-      max-width: 58ch;
+      max-width: 34ch;
+      text-wrap: pretty;
       color: var(--on-navy-muted);
       font-size: clamp(1.125rem, 1.8vw, 1.3125rem);
       line-height: 1.5;
@@ -586,6 +613,19 @@
       -webkit-box-decoration-break: clone; box-decoration-break: clone;
       transition: background-size .6s var(--ease) .1s;
     }
+    .proof-before s { color: oklch(0.42 0.03 258); }
+    .proof-after {
+      display: flex; align-items: baseline; gap: 10px;
+      margin: -6px 0 16px;
+      color: var(--success); font-size: 0.9375rem; font-weight: 700; line-height: 1.35;
+    }
+    .proof-after span {
+      flex: none;
+      padding: 3px 9px 2px; border-radius: 999px;
+      background: oklch(0.62 0.17 150 / .14); color: var(--success);
+      font-size: 0.6875rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .proof-after em { font-style: normal; text-wrap: pretty; }
     .js .proof .reveal:not(.is-in) mark { background-size: 0% 42%; }
     .js .proof .reveal:not(.is-in) .proof-before s { background-size: 0% 2px; }
 
@@ -598,8 +638,8 @@
     .proof-feature {
       display: grid;
       grid-template-columns: minmax(0, .32fr) minmax(0, 1fr);
-      grid-template-areas: "before quote" "who quote";
-      grid-template-rows: auto 1fr;
+      grid-template-areas: "before quote" "after quote" "who quote";
+      grid-template-rows: auto auto 1fr;
       column-gap: clamp(1.25rem, 4vw, 3.5rem);
       margin: 0;
       padding: clamp(1.75rem, 4vw, 2.75rem) 0;
@@ -607,6 +647,7 @@
       border-bottom: 1px solid var(--line);
     }
     .proof-feature > .proof-before { grid-area: before; align-self: start; }
+    .proof-feature > .proof-after { grid-area: after; align-self: start; }
     .proof-feature > blockquote { grid-area: quote; }
     .proof-feature > .proof-who { grid-area: who; align-self: start; margin-top: 8px; }
     .proof-feature blockquote p {
@@ -628,7 +669,17 @@
     }
     .proof-grid li { padding: clamp(1.5rem, 3vw, 2rem) clamp(1rem, 2.4vw, 1.75rem) clamp(1.5rem, 3vw, 2rem) 0; }
     .proof-grid li + li { padding-left: clamp(1rem, 2.4vw, 1.75rem); border-left: 1px solid var(--line); }
-    .proof-grid figure { margin: 0; display: grid; grid-template-rows: auto 1fr auto; height: 100%; gap: 0; }
+    .proof-grid figure {
+      margin: 0; display: grid; grid-template-rows: auto auto 1fr auto; height: 100%; gap: 0;
+      padding: 22px;
+      border-radius: var(--radius);
+      background: var(--card);
+      border: 1px solid oklch(0.25 0.03 258 / .07);
+      transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+    }
+    @media (hover: hover) {
+      .proof-grid figure:hover { transform: translateY(-4px); box-shadow: 0 18px 40px oklch(0.19 0.045 260 / .10); }
+    }
     .proof-grid blockquote p {
       margin-bottom: 18px;
       color: var(--ink);
@@ -650,7 +701,7 @@
     @media (max-width: 980px) {
       .proof-head, .proof-feature { grid-template-columns: 1fr; }
       .proof-head h2 { max-width: 20ch; }
-      .proof-feature { grid-template-areas: "before" "quote" "who"; grid-template-rows: auto; }
+      .proof-feature { grid-template-areas: "before" "after" "quote" "who"; grid-template-rows: auto; }
       .proof-feature blockquote p { margin-bottom: 18px; }
       .proof-grid { grid-template-columns: 1fr; }
       .proof-grid li, .proof-grid li + li { padding: 26px 0; border-left: 0; }
@@ -850,40 +901,98 @@
       text-transform: uppercase;
       margin-bottom: 8px;
     }
+    /* Bento: two illustrated tiles (wash, roll-out) carry the story; four small icon tiles back them up. */
     .included-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0 clamp(1.5rem, 3vw, 3rem);
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-areas: "wash wash odor curb" "wash wash insured stars" "route route route route";
+      grid-auto-rows: minmax(150px, auto);
+      gap: 14px;
+      margin-top: 14px;
     }
     .included-grid > div {
-      padding: 20px 0;
-      border-top: 1px solid oklch(1 0 0 / .14);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 22px;
+      border: 1px solid oklch(1 0 0 / .08);
+      border-radius: var(--radius);
+      background: oklch(1 0 0 / .035);
+    }
+    .included-grid > .tile-wash { grid-area: wash; min-height: 320px; }
+    .included-grid > .tile-odor { grid-area: odor; }
+    .included-grid > .tile-route { grid-area: route; min-height: 240px; }
+    .included-grid > .tile-curb { grid-area: curb; }
+    .included-grid > .tile-insured { grid-area: insured; }
+    .included-grid > .tile-stars { grid-area: stars; }
+    .included-grid > .tile-wash,
+    .included-grid > .tile-route { background-size: cover; background-position: center; }
+    .included-grid > .tile-wash {
+      background-image: linear-gradient(180deg, transparent 25%, oklch(0.16 0.04 260 / .6) 55%, oklch(0.16 0.04 260 / .96)),
+        url("/assets/images/trash-week/step-4-960.webp");
+    }
+    .included-grid > .tile-route {
+      background-image: linear-gradient(180deg, transparent 25%, oklch(0.16 0.04 260 / .6) 55%, oklch(0.16 0.04 260 / .96)),
+        url("/assets/images/trash-week/step-3-960.webp");
+      background-position: center 70%;
     }
     .included-grid strong {
       display: block;
+      margin-top: 18px;
       font-family: var(--display);
       font-weight: 700;
       color: var(--heading-light);
       font-size: 1.1875rem;
       margin-bottom: 6px;
     }
+    .included-grid > .tile-wash strong,
+    .included-grid > .tile-route strong { font-size: 1.625rem; letter-spacing: -0.02em; }
     .included-grid p { color: var(--on-navy-muted); line-height: 1.55; margin: 0; font-size: 0.9375rem; }
+    .tile-icon {
+      display: grid;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      margin-bottom: auto;
+      border-radius: 12px;
+      color: var(--gold);
+      background: oklch(0.78 0.14 85 / .12);
+    }
+    .tile-icon svg { width: 22px; height: 22px; }
 
-    .price-section { background: linear-gradient(180deg, var(--paper), oklch(0.955 0.01 210)); }
+    .price-section {
+      padding: clamp(2.5rem, 5vw, 4rem) 0 clamp(1rem, 2vw, 1.5rem);
+      background: linear-gradient(180deg, var(--paper), oklch(0.955 0.01 210));
+    }
+    /* One receipt-style card: navy price panel + terms. */
     .price-layout {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-      gap: clamp(2rem, 5vw, 4.5rem);
-      align-items: center;
+      grid-template-columns: auto minmax(0, 1fr);
+      align-items: stretch;
+      overflow: hidden;
+      border-radius: calc(var(--radius) + 6px);
+      background: var(--card);
+      border: 1px solid oklch(0.25 0.03 258 / .08);
+      box-shadow: var(--shadow);
     }
+    .price-layout > div:first-child {
+      display: grid;
+      place-items: center;
+      padding: clamp(2rem, 4vw, 3rem) clamp(2rem, 5vw, 4rem);
+      background: var(--navy);
+    }
+    .price-layout > div:last-child { padding: clamp(1.75rem, 4vw, 3rem); }
+    .price-layout h2 { font-size: clamp(1.75rem, 3vw, 2.375rem); text-wrap: balance; margin-bottom: 18px; }
     .big-price {
       margin: 0;
       font-family: var(--display);
       font-weight: 800;
-      color: var(--navy);
-      font-size: clamp(5.5rem, 13vw, 10rem);
+      color: var(--heading-light);
+      font-size: clamp(4.5rem, 9vw, 7.5rem);
       line-height: .9;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.04em;
     }
     .big-price sup {
       font-size: .35em;
@@ -898,9 +1007,9 @@
       font-family: var(--display);
       font-weight: 700;
       font-size: clamp(1.25rem, 2.5vw, 1.75rem);
-      color: var(--green-press);
+      color: var(--gold);
     }
-    .price-terms { margin: 22px 0 28px; padding: 0; list-style: none; display: grid; gap: 10px; }
+    .price-terms { margin: 0 0 24px; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 28px; }
     .price-terms li { display: flex; gap: 10px; align-items: baseline; color: var(--ink); font-weight: 600; }
     .price-terms li::before { content: "✓"; color: var(--green-press); font-weight: 700; }
 
@@ -1441,26 +1550,18 @@
     .js .price-section .reveal .price-terms li:nth-child(2), .js .price-section .reveal .price-terms li:nth-child(2)::before { transition-delay: .4s; }
     .js .price-section .reveal .price-terms li:nth-child(3), .js .price-section .reveal .price-terms li:nth-child(3)::before { transition-delay: .55s; }
     .js .price-section .reveal .price-terms li:nth-child(4), .js .price-section .reveal .price-terms li:nth-child(4)::before { transition-delay: .7s; }
-    /* 6. "What you get" rules draw left to right. */
-    .js .included-grid > div { position: relative; border-top-color: transparent; }
-    .js .included-grid > div::before {
-      content: "";
-      position: absolute;
-      top: -1px;
-      left: 0;
-      right: 0;
-      height: 1px;
-      background: oklch(1 0 0 / .14);
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform .8s var(--ease);
+    /* 6. "What you get" tiles rise in, staggered. */
+    .js .included-grid > div {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .6s var(--ease), transform .6s var(--ease);
     }
-    .js .included.is-in .included-grid > div::before { transform: scaleX(1); }
-    .js .included-grid > div:nth-child(2)::before { transition-delay: .1s; }
-    .js .included-grid > div:nth-child(3)::before { transition-delay: .2s; }
-    .js .included-grid > div:nth-child(4)::before { transition-delay: .3s; }
-    .js .included-grid > div:nth-child(5)::before { transition-delay: .4s; }
-    .js .included-grid > div:nth-child(6)::before { transition-delay: .5s; }
+    .js .included.is-in .included-grid > div { opacity: 1; transform: none; }
+    .js .included-grid > div:nth-child(2) { transition-delay: .07s; }
+    .js .included-grid > div:nth-child(3) { transition-delay: .14s; }
+    .js .included-grid > div:nth-child(4) { transition-delay: .21s; }
+    .js .included-grid > div:nth-child(5) { transition-delay: .28s; }
+    .js .included-grid > div:nth-child(6) { transition-delay: .35s; }
 
     @keyframes rise-in {
       from { opacity: 0; transform: translateY(22px); }
@@ -1489,7 +1590,8 @@
       .js .hero .price-stamp, .js .planner-day-grid input:checked + span,
       .js .choice input:checked + span, .js .stepper li.is-done .dot::after { animation: none; }
       .js .price-section .reveal .price-terms li, .js .price-section .reveal .price-terms li::before,
-      .js .included-grid > div::before { transition-delay: 0s !important; }
+      .js .included-grid > div { opacity: 1; transform: none; transition-delay: 0s !important; }
+      .js .mobile-cta { transition: none; }
     }
 
     @media (max-width: 980px) {
@@ -1508,7 +1610,10 @@
         font-weight: 700;
         text-align: center;
       }
-      .included-grid { grid-template-columns: 1fr 1fr; }
+      .included-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "wash wash" "odor curb" "insured stars" "route route";
+      }
       .hero-card { max-width: 520px; margin-top: 40px; }
       .price-stamp { right: -12px; top: -48px; }
     }
@@ -1541,9 +1646,10 @@
       }
       .js .hero .price-stamp { animation-name: stamp-band; }
       .hero .price-stamp:hover { transform: none; }
-      .included-grid, .field-grid, .choice-grid, .choice-grid.three {
+      .field-grid, .choice-grid, .choice-grid.three {
         grid-template-columns: 1fr;
       }
+      .price-terms { grid-template-columns: 1fr; }
       .choice-grid.seven { grid-template-columns: repeat(auto-fit, minmax(102px, 1fr)); }
       .signup-card { padding: 20px; }
       .step-nav { flex-wrap: wrap-reverse; }
@@ -1556,6 +1662,7 @@
       .footer-inner { align-items: flex-start; flex-direction: column; }
     }
 
+    .mobile-cta { display: none; }
     @media (max-width: 820px) {
       .nav {
         min-height: 76px;
@@ -1579,11 +1686,41 @@
         box-shadow: 0 24px 40px oklch(0.12 0.04 260 / .4);
         transform: translateY(-8px);
         opacity: 0;
+        visibility: hidden;
         pointer-events: none;
-        transition: opacity .2s var(--ease), transform .2s var(--ease);
+        /* visibility flips after the fade so closed links leave the tab order without cutting the animation */
+        transition: opacity .25s var(--ease), transform .25s var(--ease), visibility 0s linear .25s;
       }
-      .nav-menu.is-open { transform: none; opacity: 1; pointer-events: auto; }
+      .nav-menu.is-open {
+        transform: none; opacity: 1; visibility: visible; pointer-events: auto;
+        transition: opacity .25s var(--ease), transform .25s var(--ease), visibility 0s;
+      }
       .nav-menu a { min-height: 48px; padding: 12px 14px; font-size: 1rem; }
+
+      /* Thumb-zone signup bar: appears after the hero, hides once the signup form is reached. */
+      .js .mobile-cta {
+        position: fixed;
+        z-index: 30;
+        left: 12px;
+        right: 12px;
+        bottom: max(12px, env(safe-area-inset-bottom));
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 10px 10px 10px 18px;
+        border-radius: 999px;
+        background: var(--navy-deep);
+        border: 1px solid oklch(1 0 0 / .1);
+        box-shadow: 0 16px 40px oklch(0.12 0.04 260 / .45);
+        color: var(--on-navy-muted);
+        transform: translateY(140%);
+        transition: transform .5s var(--ease);
+      }
+      .js .mobile-cta.is-shown { transform: none; }
+      .mobile-cta p { margin: 0; font-size: .8125rem; line-height: 1.25; white-space: nowrap; }
+      .mobile-cta p strong { display: block; font-family: var(--display); font-size: 1.125rem; color: var(--heading-light); }
+      .mobile-cta .btn { min-height: 48px; padding-inline: 22px; white-space: nowrap; }
     }
 
     @media (max-width: 560px) {
@@ -1640,7 +1777,7 @@
         <div class="container hero-grid">
           <div>
             <p class="eyebrow rise">A Charleston service team</p>
-            <h1 id="hero-title" class="rise rise-2">Charleston bin cleaning and trash can valet in one weekly service.</h1>
+            <h1 id="hero-title" class="rise rise-2">Charleston bin cleaning and trash can valet <span class="h1-accent">in one weekly service.</span></h1>
             <p class="hero-copy rise rise-3">The Bin Boy and Trash Day Made Easy have teamed up to help homes, businesses, and properties keep trash areas cleaner, easier, and more reliable every week.</p>
             <div class="hero-actions rise rise-4">
               <a class="btn" href="#signup">Sign Up For $70/Month</a>
@@ -1718,6 +1855,7 @@
 
           <figure class="proof-feature reveal">
             <p class="proof-before"><span>Before</span> <s>Fly larva in the bins every summer</s></p>
+            <p class="proof-after"><span>After</span> <em>A maggot-free summer</em></p>
             <blockquote>
               <p>&ldquo;Thanks so much for the wonderful job. Our bin smells so fresh. We have been plagued with disgusting fly larva throughout the summer months in the past, so I am looking forward to <mark>a maggot-free summer</mark> with your wonderful service.&rdquo;</p>
             </blockquote>
@@ -1731,6 +1869,7 @@
             <li>
               <figure>
                 <p class="proof-before"><span>Before</span> <s>Resident complaints about trash</s></p>
+                <p class="proof-after"><span>After</span> <em>Reduced resident complaints about trash almost entirely</em></p>
                 <blockquote><p>&ldquo;Trash Day Made Easy has <mark>reduced resident complaints about trash almost entirely</mark>. The photo confirmation gives us the accountability we never had with our last vendor.&rdquo;</p></blockquote>
                 <figcaption class="proof-who">
                   <strong>Property manager, Charleston multifamily</strong>
@@ -1741,6 +1880,7 @@
             <li>
               <figure>
                 <p class="proof-before"><span>Before</span> <s>Bins between guests</s></p>
+                <p class="proof-after"><span>After</span> <em>Guests stopped mentioning it</em></p>
                 <blockquote><p>&ldquo;For our STR properties, having trash and bins handled between guests was always a pain point. This service removed it completely. <mark>Guests stopped mentioning it</mark>, in a good way.&rdquo;</p></blockquote>
                 <figcaption class="proof-who">
                   <strong>Short-term rental operator, Charleston</strong>
@@ -1751,6 +1891,7 @@
             <li>
               <figure>
                 <p class="proof-before"><span>Before</span> <s>Dirty, smelly recycle bins</s></p>
+                <p class="proof-after"><span>After</span> <em>Easy peasy process, too</em></p>
                 <blockquote><p>&ldquo;So pleased with the cleaning and deodorizing of our garbage and recycle bins by The Bin Boy! <mark>Easy peasy process, too!</mark> Will use them again for sure! Thank you!&rdquo;</p></blockquote>
                 <figcaption class="proof-who">
                   <strong>The Bin Boy customer</strong>
@@ -1823,12 +1964,12 @@
           <div class="included reveal">
             <h3>What you get</h3>
             <div class="included-grid" aria-label="Service benefits">
-              <div><strong>Cleaner bins</strong><p>Monthly washing removes buildup, grime, and trash residue.</p></div>
-              <div><strong>Less odor</strong><p>Cleaner cans and timely movement keep trash areas fresher.</p></div>
-              <div><strong>Reliable trash days</strong><p>Weekly roll-out and roll-in keeps bins where they need to be.</p></div>
-              <div><strong>Better curb appeal</strong><p>Bins spend less time sitting out; trash zones look cared for.</p></div>
-              <div><strong>Licensed and insured</strong><p>Local crews with the coverage property owners expect.</p></div>
-              <div><strong>Five-star reviewed</strong><p>Backed by the reputation both brands have built locally.</p></div>
+              <div class="tile-wash"><strong>Cleaner bins</strong><p>Monthly washing removes buildup, grime, and trash residue.</p></div>
+              <div class="tile-odor"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"/></svg></span><strong>Less odor</strong><p>Cleaner cans and timely movement keep trash areas fresher.</p></div>
+              <div class="tile-route"><strong>Reliable trash days</strong><p>Weekly roll-out and roll-in keeps bins where they need to be.</p></div>
+              <div class="tile-curb"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><strong>Better curb appeal</strong><p>Bins spend less time sitting out; trash zones look cared for.</p></div>
+              <div class="tile-insured"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><strong>Licensed and insured</strong><p>Local crews with the coverage property owners expect.</p></div>
+              <div class="tile-stars"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span><strong>Five-star reviewed</strong><p>Backed by the reputation both brands have built locally.</p></div>
             </div>
           </div>
         </div>
@@ -2084,6 +2225,11 @@
       </section>
     </main>
 
+    <div class="mobile-cta" data-role="mobile-cta">
+      <p><strong>$70/month</strong>$0 today &middot; no contract</p>
+      <a class="btn" href="#signup">Start Service</a>
+    </div>
+
     <footer class="footer">
       <div class="container footer-inner">
         <div><strong>Your Trash Day Team</strong><br>The Bin Boy + Trash Day Made Easy<br>Serving the Charleston, SC area</div>
@@ -2170,6 +2316,30 @@
         reveals.forEach(function (el) { io.observe(el); });
       } else {
         reveals.forEach(function (el) { el.classList.add('is-in'); });
+      }
+
+      // Mobile signup bar: shown once the hero is scrolled away, hidden from the signup form onward.
+      var mobileCta = document.querySelector('[data-role="mobile-cta"]');
+      var heroEl = document.querySelector('.hero');
+      var signupEl = document.getElementById('signup');
+      if (mobileCta && heroEl && signupEl && 'IntersectionObserver' in window) {
+        var heroGone = false;
+        var signupReached = false;
+        var syncCta = function () {
+          var show = heroGone && !signupReached;
+          mobileCta.classList.toggle('is-shown', show);
+          mobileCta.inert = !show; // keep the off-screen button out of the tab order
+        };
+        syncCta();
+        new IntersectionObserver(function (entries) {
+          heroGone = !entries[0].isIntersecting;
+          syncCta();
+        }).observe(heroEl);
+        new IntersectionObserver(function (entries) {
+          var e = entries[0];
+          signupReached = e.isIntersecting || e.boundingClientRect.top < 0;
+          syncCta();
+        }, {threshold: 0.05}).observe(signupEl);
       }
 
       function byName(name) {
