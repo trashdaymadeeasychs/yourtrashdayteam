@@ -1,7 +1,7 @@
 node_modules/
 .env
 .env.local
-package-lock.json
+dist/
 
 # Local Netlify folder
 .netlify

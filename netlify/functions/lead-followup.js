@@ -127,6 +127,15 @@ async function runFollowup(options) {
 
   await ensureLeadsTable(sql);
   if (await signupsTableExists(sql)) await closeConvertedLeads(sql);
+  const [schema] = await sql`SELECT to_regclass('public.ytt_enrollments') AS t`;
+  if (schema?.t) {
+    await sql`UPDATE partner_service_leads l
+      SET status = 'converted', converted_at = now(), updated_at = now()
+      WHERE l.status = 'open' AND EXISTS (
+        SELECT 1 FROM ytt_enrollments e WHERE e.enrolled_at IS NOT NULL
+          AND (e.submission_id::text = l.lead_id OR (e.email = l.email AND e.enrolled_at >= l.created_at))
+      )`;
+  }
 
   const leads = await dueLeads(sql);
   if (!leads.length) return { sent: 0 };
