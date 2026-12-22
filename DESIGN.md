@@ -26,7 +26,7 @@ Strategy: **Committed.** Deep navy carries the hero, the service panel, and the 
 
 - **Display: Bricolage Grotesque** (Google Fonts, variable). Sturdy, characterful grotesque with workwear warmth; used for h1–h3 at heavy weights (700–800), tight line-height (0.95–1.05), slight negative tracking on the largest sizes.
 - **Body/UI: Public Sans** (Google Fonts). Plain, civic, trustworthy; 400/600/700. Form labels 600, never 900.
-- Hero h1: `text-wrap: balance`, tracking `-0.03em`, leading `0.92`; the closing phrase ("in one weekly service.") is set in gold with a soft gold underline band. Hero copy capped at 34ch.
+- Hero h1: `text-wrap: balance`, tracking `-0.03em`, leading `0.92`; the closing phrase ("& trash can valet.") is set in gold with a soft gold underline band. Hero copy capped at 34ch.
 - Scale ratio ≥1.3: hero `clamp(2.75rem, 5.6vw, 4.75rem)`, h2 `clamp(2rem, 4vw, 3.25rem)`, h3 ~1.5rem, body 1.0625rem, small 0.875rem.
 - Body line length capped at 65ch. On navy, line-height +0.05.
 
@@ -42,10 +42,10 @@ Strategy: **Committed.** Deep navy carries the hero, the service panel, and the 
 - **Hero scene:** the dusk frame of the trash week scene (`step-1`) sits behind the hero, faded into navy by a left-to-right gradient so the type stays on solid navy; phones get a top-down fade over the 960px frame. The planner card stays opaque.
 - **Before → After reviews:** each review pairs the red struck-through "Before" with a green "After" chip whose text is the customer's own highlighted phrase, never paraphrased. Secondary reviews sit on light cards that lift slightly on hover (hover-capable devices only).
 - **"What you get" bento:** a 4-column bento on navy. Two illustrated tiles carry the story (Cleaner bins = the Bin Boy wash frame, 2×2; Reliable trash days = the roll-in frame, full-width); the four supporting benefits are small tiles with a single gold line icon. Two columns under 980px. This is the one place icon tiles are used.
-- **Pricing card:** one card, navy price panel ($70 in light type, "per month" in gold) beside the heading, terms in two columns, and the CTA.
-- **Mobile signup bar:** under 820px (JS only), a solid navy pill fixed to the bottom with "$70/month · $0 today · no contract" and a Start Service button. It appears once the hero has scrolled away, hides from the signup form onward, and is `inert` while hidden.
+- **Pricing cards:** Monthly Trash Bin Washing ($25), Weekly Trash Valet ($49), and Combo Service ($70). The cards share a baseline for every action. Combo uses a navy panel, gold badge and green primary action. Below 800px the cards stack.
+- **Mobile signup bar:** under 820px (JS only), a solid navy pill fixed to the bottom with "From $25/month" and a View Plans button. It appears between pricing and signup, and is `inert` while hidden.
 - **Numbered lists over icon cards.** Pain points and steps use leading numbers, not icon+heading card grids (the "What you get" bento above is the deliberate exception).
-- No side-stripe accents, no gradient text, no glassmorphism, no identical card grids.
+- No side-stripe accents, no gradient text, no glassmorphism, reserve repeated cards for plan comparison.
 
 ## Layout
 

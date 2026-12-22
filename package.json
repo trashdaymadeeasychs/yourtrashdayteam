@@ -3,10 +3,17 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "build": "node scripts/build.js",
+    "test:browser": "node scripts/browser-check.js",
+    "catalog": "node scripts/catalog.js"
   },
   "dependencies": {
-    "@neondatabase/serverless": "^0.10.4",
-    "stripe": "^16.0.0"
+    "@neondatabase/serverless": "1.2.2",
+    "stripe": "23.4.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "playwright-core": "1.66.1"
   }
 }
