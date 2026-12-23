@@ -5,7 +5,47 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { chromium } = require('playwright-core');
-const { quote } = require('../assets/js/plans');
+const { plans, quote } = require('../assets/js/plans');
+
+async function checkQuotes(page) {
+  const rows = await page.locator('[data-quote]').evaluate(builder => {
+    const results = [];
+    const get = selector => builder.querySelector(selector);
+    const town = get('#pb-town');
+    for (const plan of builder.querySelectorAll('[name=quote_plan]')) {
+      plan.checked = true;
+      for (const bins of builder.querySelectorAll('[name=quote_bins]')) {
+        bins.checked = true;
+        for (const day of builder.querySelectorAll('[name=quote_day]')) {
+          day.checked = true;
+          for (const area of town.options) {
+            town.value = area.value;
+            town.dispatchEvent(new Event('change', { bubbles:true }));
+            results.push({
+              plan:plan.value, bins:Number(bins.value), day:day.value, area:area.value,
+              amount:get('[data-quote-amount]').textContent,
+              sms:new URL(get('[data-quote-sms]').href).searchParams.get('body'),
+              areaText:get('[data-quote-area]').hidden ? '' : get('[data-quote-area]').textContent
+            });
+          }
+        }
+      }
+    }
+    return results;
+  });
+  assert.equal(rows.length, 3 * 4 * 8 * 9);
+  for (const row of rows) {
+    const {plan, bins, area, day, amount, sms, areaText} = row;
+    const cost = '$' + quote(plan, [bins]).total / 100;
+    assert.equal(amount, cost + (bins === 4 && plan !== 'combo' ? '+' : ''));
+    assert.ok(sms.includes(plans[plan].name) && sms.includes('(' + amount + ' per month)'));
+    assert.ok(sms.includes(day === 'Not sure' ? 'not sure' : day));
+    if (!area) assert.equal(areaText, '');
+    else if (area === 'other') assert.ok(areaText.includes('may not service') && sms.includes('Can you service'));
+    else assert.ok(areaText.includes(area) && sms.includes(area));
+  }
+  console.log(rows.length + ' hero quote combinations passed');
+}
 
 async function run() {
   const browser = await chromium.launch({channel: 'chrome', headless: true});
@@ -55,6 +95,26 @@ async function run() {
       });
       await page.goto('http://localhost/');
       assert.deepEqual(errors, []);
+      if (width === 1440) await checkQuotes(page);
+      await page.locator('label:has(input[name=quote_plan][value=' + plan + '])').click();
+      await page.locator('label:has(input[name=quote_bins][value="' + Math.min(bins,4) + '"])').click();
+      await page.locator('label:has(input[name=quote_day][value=Monday])').click();
+      await page.selectOption('#pb-town', 'Charleston');
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
+      if (process.env.QA_SCREENSHOTS) {
+        await page.locator('.hero').screenshot({path:path.join(process.env.QA_SCREENSHOTS,'hero-' + width + '.png')});
+      }
+      await page.click('[data-quote-book]');
+      assert.equal(await page.inputValue('#plan'), plan);
+      assert.equal(await page.inputValue('#number_of_bins'), String(Math.min(bins,4)));
+      assert.equal(await page.inputValue('input[name=trash_pickup_day]:checked'), 'Monday');
+      assert.equal(await page.textContent('#summary-total'), '$' + total / 100 + '/month');
+      assert.equal(submissions.length, 0);
+      if (width === 1440) {
+        await page.locator('label:has(input[name=quote_day][value="Not sure"])').click();
+        await page.click('[data-quote-book]');
+        assert.equal(await page.locator('input[name=trash_pickup_day]:checked').count(), 0);
+      }
       await page.locator('#pricing').scrollIntoViewIfNeeded();
       await page.locator('.plan.is-in').first().waitFor();
       const boxes = await page.locator('.plan').evaluateAll(nodes => nodes.map(n => {

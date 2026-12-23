@@ -1,6 +1,7 @@
 'use strict';
 
 const { plans } = require('../../../assets/js/plans');
+const { describePropertyPrice } = require('./pricing');
 const { sendSignupNotification } = require('./signup-notification');
 
 function escape(value) {
@@ -14,8 +15,8 @@ function compose(row, job, ctx) {
   const name = escape(row.first_name + ' ' + row.last_name);
   const amount = '$' + row.monthly_cents / 100 + '/month';
   const summary = '<strong>' + plans[row.plan].name + ' · ' + amount + '</strong>';
-  const properties = row.properties.map(p => '<li>' + escape(p.address) + ' · ' + p.number_of_bins +
-    (p.number_of_bins === 1 ? ' bin' : ' bins') + '</li>').join('');
+  const properties = row.properties.map(p => '<li>' + escape(p.address) + ' · ' +
+    escape(describePropertyPrice(p)) + '</li>').join('');
   const start = row.start_day && new Date(row.start_day + 'T12:00Z').toLocaleDateString('en-US', {
     timeZone: 'America/New_York', month: 'long', day: 'numeric', year: 'numeric'
   });

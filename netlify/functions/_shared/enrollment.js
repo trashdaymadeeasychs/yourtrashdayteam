@@ -1,6 +1,7 @@
 'use strict';
 
 const { quote } = require('../../../assets/js/plans');
+const { priceProperties } = require('./pricing');
 const { LEAD_ID_RE, markLeadConverted } = require('./leads');
 const { RequestError } = require('./runtime');
 
@@ -62,7 +63,7 @@ function normalize(body) {
   const { total, additional } = quote(plan, properties.map(p => p.number_of_bins));
   if (body.monthly_cents !== total) throw new RequestError('Your total has changed. Please refresh and review the price.');
   return {
-    submission_id: body.submission_id.toLowerCase(), properties, plan,
+    submission_id: body.submission_id.toLowerCase(), properties: priceProperties(plan, properties), plan,
     monthly_cents: total, additional_bins: additional,
     first_name: field(body.first_name, 80, 'first name', true),
     last_name: field(body.last_name, 80, 'last name', true),
@@ -90,7 +91,12 @@ async function prepare({ sql, stripe }, data) {
     throw new RequestError('This form has expired. Refresh to start again.', 409);
   }
   // A public email address never grants access to an existing Stripe customer.
-  const metadata = { enrollment: row.id, plan: data.plan };
+  const metadata = {
+    enrollment: row.id, plan: data.plan,
+    property_count: String(data.properties.length),
+    monthly_price: (data.properties[0].monthly_cents / 100).toFixed(2),
+    monthly_price_total: (data.monthly_cents / 100).toFixed(2)
+  };
   const customer = row.stripe_customer_id || (await stripe.customers.create({
     email: data.email, phone: data.phone, name: data.first_name + ' ' + data.last_name, metadata
   }, { idempotencyKey: 'ytt/customer/' + row.id })).id;

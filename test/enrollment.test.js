@@ -106,6 +106,7 @@ for (const [plan,bins,total,extra] of [['wash',3,3500,2],['valet',3,5400,1],['co
     await assert.rejects(prepare(ctx,{...data,email:'changed@example.org'}),/restart/);
     assert.deepEqual(ctx.calls.map(c=>c[0]),['customer','setup']);
     assert.equal(ctx.intent.usage,'off_session');
+    assert.equal(ctx.intent.metadata.monthly_price_total,(total / 100).toFixed(2));
     assert.deepEqual(ctx.intent.allowed_payment_method_types,['card']);
     assert.equal(ctx.intent.amount,undefined);
     await assert.rejects(complete(ctx,ctx.intent.id,data.submission_id),/unconfirmed/);
@@ -119,6 +120,7 @@ for (const [plan,bins,total,extra] of [['wash',3,3500,2],['valet',3,5400,1],['co
     assert.equal(row.subscription_id,null);
     assert.equal(row.monthly_cents,total);
     assert.equal(row.additional_bins,extra);
+    assert.equal(row.properties[0].monthly_cents,total);
     assert.equal(row.card_summary,'visa •••• 4242');
     assert.equal((await sql`SELECT id FROM ytt_mail WHERE enrollment_id = ${id}`).length,2);
     assert.equal((await admin(ctx,{action:'list',id})).rows[0].email,data.email);

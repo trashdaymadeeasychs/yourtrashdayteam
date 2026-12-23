@@ -13,6 +13,8 @@ The production site is a Netlify static build with Node functions, Neon Postgres
 
 One signup covers 1–20 properties on one plan. Each address has its own allowance and 1–30 bins. All addresses must be approved together and use one start date. For separate decisions or billing dates, submit separate enrollments. Combo has no extra-bin fee. Review overlapping addresses manually. The database blocks duplicate approvals for the same email, primary address and plan.
 
+The hero quote, signup and server use `assets/js/plans.js` for pricing. The 4+ option uses four bins as a minimum. Confirm the exact number at signup. The town selector does not grant service approval. The team review email itemizes the saved monthly cost for each new property.
+
 ## Provision an environment
 
 1. Apply [the migration](migrations/001_enrollments.sql) in a single transaction on the target Neon database. PostgreSQL 14+ is required. Verify the tables ytt_enrollments, ytt_mail and ytt_admin_login and the ytt_enrollment_mail trigger. This additive script can run repeatedly. Historical partner_service_signups remain separate and cannot be activated through the new dashboard. The existing lead capture and 15-minute follow-up digest continue to operate.
