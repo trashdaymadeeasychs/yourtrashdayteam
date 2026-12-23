@@ -6,11 +6,11 @@ brand
 
 ## Users
 
-Charleston-area homeowners, short-term rental owners, business owners, and property managers who are tired of dealing with trash day. They land here from a referral, a truck decal, a door hanger, or a social post, usually on a phone, often in the evening. Their job to be done: decide in about ninety seconds whether these two local crews are legitimate, understand exactly what $70/month buys, and hand over a card without anxiety. A secondary audience is property managers evaluating the service for multiple units, who skim for "licensed and insured," pricing clarity, and cancellation terms.
+Charleston-area homeowners, short-term rental owners, business owners, and property managers who are tired of dealing with trash day. They land here from a referral, a truck decal, a door hanger, or a social post, usually on a phone, often in the evening. Their job to be done: decide in about ninety seconds whether these two local crews are legitimate, compare $25 washing, $49 valet and $70 Combo, and hand over a card without anxiety. A secondary audience is property managers evaluating the service for multiple units, who skim for "licensed and insured," pricing clarity, and cancellation terms.
 
 ## Product Purpose
 
-Your Trash Day Team is a co-branded offer from two established Charleston companies: Trash Day Made Easy (weekly bin roll-out and roll-in valet) and The Bin Boy (monthly bin washing). The page is the entire product surface: one landing page that explains the combined service, earns trust fast, and converts through a Stripe card-on-file signup form (no charge today, Pending Approval, auto-billed on the 1st after approval: $70/month per property with 2 bins included, +$5/month per additional bin). Success is a completed signup form, or a phone call to 843-955-3132 from someone who almost signed up.
+Your Trash Day Team is a co-branded offer from two established Charleston companies: Trash Day Made Easy (weekly bin roll-out and roll-in valet) and The Bin Boy (monthly bin washing). The homepage lets visitors quote a plan for their bins, text the quote to the team or carry it into a Stripe card-on-file signup form (no charge today, Pending Approval, automatic monthly billing from the approved start date). Success is a completed signup form, or a phone call to 843-955-3132 from someone who almost signed up.
 
 ## Brand Personality
 
@@ -25,7 +25,7 @@ Hardworking, neighborly, spotless. This is a crew you'd wave at from the porch: 
 
 ## Design Principles
 
-1. **The price is the hero.** $70/month, what it includes, when billing happens, and how to cancel appear early, plainly, and more than once. Clarity converts better than persuasion here.
+1. **The price is the hero.** Plan prices, bin allowances, billing dates and how to cancel appear early, plainly, and more than once. Clarity converts better than persuasion here.
 2. **Trust before transaction.** Real logos, a real phone number, licensed/insured/reviewed proof, and honest billing language must all be visible before the card fields.
 3. **Two crews, one team.** The co-brand is the story. Both identities stay visible and equal; the page ties them together rather than inventing a third brand that erases them.
 4. **Blue-collar craft, not startup polish.** The page should feel like a well-kept work truck: sturdy type, confident color, everything labeled, nothing decorative for its own sake.

@@ -5,18 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Charleston Bin Cleaning &amp; Trash Can Valet | Your Trash Day Team</title>
-  <meta name="description" content="Charleston bin cleaning plus weekly trash can valet in one monthly service. The Bin Boy washes your bins monthly while Trash Day Made Easy rolls them out and back each week. Serving Charleston, Mount Pleasant &amp; Summerville.">
+  <meta name="description" content="Choose monthly bin washing from $25, weekly trash can valet from $49, or both for $70 a month in Charleston, Mount Pleasant and Summerville.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://yourtrashdayteam.com/">
-  <meta property="og:title" content="Clean Bins. Easy Trash Days. One Simple Weekly Service.">
-  <meta property="og:description" content="Weekly bin roll-out and roll-in service with monthly bin washing from The Bin Boy and Trash Day Made Easy.">
+  <meta property="og:title" content="Clean Bins. Easy Trash Days. Three Monthly Plans.">
+  <meta property="og:description" content="Weekly bin valet, monthly washing, or both from The Bin Boy and Trash Day Made Easy.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yourtrashdayteam.com/">
   <meta property="og:image" content="https://yourtrashdayteam.com/og-social-preview.jpg">
   <meta property="og:site_name" content="Your Trash Day Team">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Clean Bins. Easy Trash Days. One Simple Weekly Service.">
-  <meta name="twitter:description" content="Weekly bin roll-out and roll-in service with monthly bin washing from The Bin Boy and Trash Day Made Easy in Charleston, SC.">
+  <meta name="twitter:title" content="Clean Bins. Easy Trash Days. Three Monthly Plans.">
+  <meta name="twitter:description" content="Weekly bin valet, monthly washing, or both from The Bin Boy and Trash Day Made Easy in Charleston, SC.">
   <meta name="twitter:image" content="https://yourtrashdayteam.com/og-social-preview.jpg">
   <link rel="icon" href="/assets/images/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,25 +24,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
-  <script>
-    // PRICING TABLE: the one place prices live in this page's JavaScript (used by the
-    // hero price builder and the signup form). It must match the prices written in the
-    // page copy (hero stamp, "Simple pricing", JSON-LD offer), /faq/, the other pages,
-    // llms.txt, and netlify/functions/_shared/pricing.js, which the server bills from.
-    window.YTDT_PRICING = {
-      basePerProperty: 70, // dollars per month per property: weekly valet + monthly wash
-      includedBins: 2,     // bins covered by the base price
-      perExtraBin: 5,      // dollars per month for each bin beyond includedBins
-      period: 'month'
-    };
-    // Monthly price for one property with this many bins (blank or invalid counts as 1).
-    window.ytdtPropertyPrice = function (bins) {
-      var p = window.YTDT_PRICING;
-      var n = parseInt(bins, 10);
-      if (!(n >= 1)) n = 1;
-      return p.basePerProperty + Math.max(0, n - p.includedBins) * p.perExtraBin;
-    };
-  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -52,7 +33,7 @@
         "@id": "https://yourtrashdayteam.com/#website",
         "url": "https://yourtrashdayteam.com/",
         "name": "Your Trash Day Team",
-        "description": "Weekly bin roll-out and roll-in service plus monthly bin washing from The Bin Boy and Trash Day Made Easy in Charleston, SC.",
+        "description": "Weekly bin valet, monthly bin washing, or both from The Bin Boy and Trash Day Made Easy in Charleston, SC.",
         "publisher": { "@id": "https://yourtrashdayteam.com/#organization" }
       },
       {
@@ -60,9 +41,9 @@
         "@id": "https://yourtrashdayteam.com/#organization",
         "name": "Your Trash Day Team",
         "url": "https://yourtrashdayteam.com/",
-        "description": "A combined weekly bin valet and monthly bin washing service offered together by The Bin Boy and Trash Day Made Easy.",
+        "description": "Weekly trash valet and monthly bin washing are available separately or together from The Bin Boy and Trash Day Made Easy.",
         "telephone": "+1-843-955-3132",
-        "priceRange": "From $70/month",
+        "priceRange": "From $25/month",
         "image": "https://yourtrashdayteam.com/og-social-preview.jpg",
         "geo": { "@type": "GeoCoordinates", "latitude": 32.77650, "longitude": -79.93090 },
         "contactPoint": {
@@ -97,9 +78,9 @@
       {
         "@type": "Service",
         "@id": "https://yourtrashdayteam.com/#service",
-        "name": "Weekly Bin Valet + Monthly Bin Washing",
-        "serviceType": "Trash bin roll-out and roll-in valet with monthly bin washing",
-        "description": "Trash Day Made Easy rolls bins to the curb before pickup and brings them back after collection each week. The Bin Boy washes the bins once a month. One simple monthly price for homes, businesses, and properties in the Charleston, SC area.",
+        "name": "Trash Bin Washing, Weekly Trash Valet and Combo Service",
+        "serviceType": "Trash bin valet and washing plans",
+        "description": "Trash Day Made Easy rolls bins to the curb before pickup and brings them back after collection each week. The Bin Boy washes the bins once a month. Choose one service or combine both for properties in the Charleston, SC area.",
         "areaServed": [
           { "@type": "City", "name": "Charleston, SC" },
           { "@type": "City", "name": "North Charleston, SC" },
@@ -113,13 +94,32 @@
           { "@type": "Organization", "name": "Trash Day Made Easy", "url": "https://www.trashdaymadeeasy.com/" },
           { "@type": "Organization", "name": "The Bin Boy", "url": "https://www.thebinboy.com/" }
         ],
-        "offers": {
-          "@type": "Offer",
-          "price": "70.00",
-          "priceCurrency": "USD",
-          "url": "https://yourtrashdayteam.com/#signup",
-          "description": "$70 per month per property with 2 bins included, plus $5 per month for each additional bin. Billed on the 1st after approval. No contract; pause or cancel anytime."
-        }
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Monthly Trash Bin Washing",
+            "price": "25.00",
+            "priceCurrency": "USD",
+            "url": "https://yourtrashdayteam.com/?plan=wash#signup",
+            "description": "Monthly washing and sanitization. One trash bin included. $5/month for each additional bin. Monthly billing starts on the approved service date."
+          },
+          {
+            "@type": "Offer",
+            "name": "Weekly Trash Valet",
+            "price": "49.00",
+            "priceCurrency": "USD",
+            "url": "https://yourtrashdayteam.com/?plan=valet#signup",
+            "description": "Roll-out before weekly pickup. Roll-in after collection. Two bins included. $5/month for each additional bin. Monthly billing starts on the approved service date."
+          },
+          {
+            "@type": "Offer",
+            "name": "Combo Service",
+            "price": "70.00",
+            "priceCurrency": "USD",
+            "url": "https://yourtrashdayteam.com/?plan=combo#signup",
+            "description": "Weekly trash valet. Monthly washing and sanitization. Both services in one subscription. Flat monthly rate per property. Monthly billing starts on the approved service date."
+          }
+        ]
       }
     ]
   }
@@ -320,15 +320,34 @@
       position: relative;
       padding: clamp(3.5rem, 8vw, 6.5rem) 0 clamp(3rem, 7vw, 5.5rem);
       color: var(--on-navy);
-      background: linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+      /* The dusk curb scene sits behind the hero, fading into navy under the type. */
+      background:
+        linear-gradient(90deg,
+          var(--navy-deep) 0%,
+          oklch(0.19 0.045 260 / .96) 34%,
+          oklch(0.19 0.045 260 / .62) 58%,
+          oklch(0.19 0.045 260 / .28) 100%),
+        url("/assets/images/trash-week/step-1-1600.webp") 70% 60% / cover no-repeat,
+        var(--navy-deep);
     }
     .hero::after {
       content: "";
       position: absolute;
       inset: auto 0 0 0;
-      height: 120px;
-      background: radial-gradient(120% 100% at 50% 100%, oklch(0.62 0.17 150 / .12), transparent 70%);
+      height: 220px;
+      background: linear-gradient(180deg, transparent, var(--navy-deep) 92%);
       pointer-events: none;
+    }
+    @media (max-width: 980px) {
+      .hero {
+        background:
+          linear-gradient(180deg,
+            oklch(0.19 0.045 260 / .55) 0%,
+            oklch(0.19 0.045 260 / .9) 30%,
+            var(--navy-deep) 55%),
+          url("/assets/images/trash-week/step-1-960.webp") 62% 0 / 180% auto no-repeat,
+          var(--navy-deep);
+      }
     }
     .hero-grid {
       position: relative;
@@ -362,12 +381,20 @@
       max-width: 720px;
       margin-bottom: 22px;
       color: var(--heading-light);
-      font-size: clamp(2.75rem, 6.5vw, 5.25rem);
-      line-height: .96;
-      letter-spacing: -0.015em;
+      font-size: clamp(2.75rem, 5.6vw, 4.75rem);
+      line-height: .92;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+    .h1-accent {
+      color: var(--gold);
+      background: linear-gradient(transparent 82%, oklch(0.78 0.14 85 / .28) 82%);
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
     }
     .hero-copy {
-      max-width: 58ch;
+      max-width: 34ch;
+      text-wrap: pretty;
       color: var(--on-navy-muted);
       font-size: clamp(1.125rem, 1.8vw, 1.3125rem);
       line-height: 1.5;
@@ -401,7 +428,7 @@
       box-shadow: 0 30px 80px oklch(0.12 0.04 260 / .45);
     }
     /* ---------- Hero price builder (scoped: .price-builder) ---------- */
-    .price-builder { padding: clamp(20px, 3vw, 26px); }
+    .price-builder { min-width: 0; padding: clamp(20px, 3vw, 26px); }
     .price-builder .pb-logos {
       display: flex;
       align-items: center;
@@ -473,7 +500,14 @@
     }
     .price-builder .pb-chips input:focus-visible + span { outline: 3px solid var(--gold); outline-offset: 2px; }
     .price-builder .pb-chips span:active { transform: translateY(1px); }
-    .price-builder select { cursor: pointer; }
+    .price-builder select { cursor: pointer; min-width: 0; }
+    .price-builder .pb-plans { grid-template-columns: repeat(3, 1fr); }
+    .price-builder .pb-plans span { border-radius: 999px; }
+    .price-builder .pb-step legend { max-width: 100%; }
+    .price-builder .pb-sms { overflow-wrap: anywhere; }
+    @media (min-width: 821px) {
+      .price-builder .pb-title { padding-right: 104px; }
+    }
     .price-builder .pb-result {
       margin-top: 4px;
       padding: 14px 18px;
@@ -506,7 +540,7 @@
       letter-spacing: -0.01em;
     }
     .price-builder .pb-per { color: var(--on-navy-muted); font-weight: 600; }
-    .price-builder .pb-rule { font-size: 0.8125rem; letter-spacing: 0; text-transform: none; }
+    .price-builder .pb-rule { font-size: 0.8125rem; letter-spacing: 0; text-transform: none; text-wrap: balance; }
     .price-builder .pb-math { margin: 6px 0 0; color: var(--on-navy-muted); font-size: 0.875rem; line-height: 1.4; }
     .price-builder .pb-summary {
       display: flex;
@@ -642,6 +676,19 @@
       -webkit-box-decoration-break: clone; box-decoration-break: clone;
       transition: background-size .6s var(--ease) .1s;
     }
+    .proof-before s { color: oklch(0.42 0.03 258); }
+    .proof-after {
+      display: flex; align-items: baseline; gap: 10px;
+      margin: -6px 0 16px;
+      color: var(--success); font-size: 0.9375rem; font-weight: 700; line-height: 1.35;
+    }
+    .proof-after span {
+      flex: none;
+      padding: 3px 9px 2px; border-radius: 999px;
+      background: oklch(0.62 0.17 150 / .14); color: var(--success);
+      font-size: 0.6875rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .proof-after em { font-style: normal; text-wrap: pretty; }
     .js .proof .reveal:not(.is-in) mark { background-size: 0% 42%; }
     .js .proof .reveal:not(.is-in) .proof-before s { background-size: 0% 2px; }
 
@@ -654,8 +701,8 @@
     .proof-feature {
       display: grid;
       grid-template-columns: minmax(0, .32fr) minmax(0, 1fr);
-      grid-template-areas: "before quote" "who quote";
-      grid-template-rows: auto 1fr;
+      grid-template-areas: "before quote" "after quote" "who quote";
+      grid-template-rows: auto auto 1fr;
       column-gap: clamp(1.25rem, 4vw, 3.5rem);
       margin: 0;
       padding: clamp(1.75rem, 4vw, 2.75rem) 0;
@@ -663,6 +710,7 @@
       border-bottom: 1px solid var(--line);
     }
     .proof-feature > .proof-before { grid-area: before; align-self: start; }
+    .proof-feature > .proof-after { grid-area: after; align-self: start; }
     .proof-feature > blockquote { grid-area: quote; }
     .proof-feature > .proof-who { grid-area: who; align-self: start; margin-top: 8px; }
     .proof-feature blockquote p {
@@ -684,7 +732,17 @@
     }
     .proof-grid li { padding: clamp(1.5rem, 3vw, 2rem) clamp(1rem, 2.4vw, 1.75rem) clamp(1.5rem, 3vw, 2rem) 0; }
     .proof-grid li + li { padding-left: clamp(1rem, 2.4vw, 1.75rem); border-left: 1px solid var(--line); }
-    .proof-grid figure { margin: 0; display: grid; grid-template-rows: auto 1fr auto; height: 100%; gap: 0; }
+    .proof-grid figure {
+      margin: 0; display: grid; grid-template-rows: auto auto 1fr auto; height: 100%; gap: 0;
+      padding: 22px;
+      border-radius: var(--radius);
+      background: var(--card);
+      border: 1px solid oklch(0.25 0.03 258 / .07);
+      transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+    }
+    @media (hover: hover) {
+      .proof-grid figure:hover { transform: translateY(-4px); box-shadow: 0 18px 40px oklch(0.19 0.045 260 / .10); }
+    }
     .proof-grid blockquote p {
       margin-bottom: 18px;
       color: var(--ink);
@@ -706,7 +764,7 @@
     @media (max-width: 980px) {
       .proof-head, .proof-feature { grid-template-columns: 1fr; }
       .proof-head h2 { max-width: 20ch; }
-      .proof-feature { grid-template-areas: "before" "quote" "who"; grid-template-rows: auto; }
+      .proof-feature { grid-template-areas: "before" "after" "quote" "who"; grid-template-rows: auto; }
       .proof-feature blockquote p { margin-bottom: 18px; }
       .proof-grid { grid-template-columns: 1fr; }
       .proof-grid li, .proof-grid li + li { padding: 26px 0; border-left: 0; }
@@ -906,59 +964,114 @@
       text-transform: uppercase;
       margin-bottom: 8px;
     }
+    /* Bento: two illustrated tiles (wash, roll-out) carry the story; four small icon tiles back them up. */
     .included-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0 clamp(1.5rem, 3vw, 3rem);
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-areas: "wash wash odor curb" "wash wash insured stars" "route route route route";
+      grid-auto-rows: minmax(150px, auto);
+      gap: 14px;
+      margin-top: 14px;
     }
     .included-grid > div {
-      padding: 20px 0;
-      border-top: 1px solid oklch(1 0 0 / .14);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 22px;
+      border: 1px solid oklch(1 0 0 / .08);
+      border-radius: var(--radius);
+      background: oklch(1 0 0 / .035);
+    }
+    .included-grid > .tile-wash { grid-area: wash; min-height: 320px; }
+    .included-grid > .tile-odor { grid-area: odor; }
+    .included-grid > .tile-route { grid-area: route; min-height: 240px; }
+    .included-grid > .tile-curb { grid-area: curb; }
+    .included-grid > .tile-insured { grid-area: insured; }
+    .included-grid > .tile-stars { grid-area: stars; }
+    .included-grid > .tile-wash,
+    .included-grid > .tile-route { background-size: cover; background-position: center; }
+    .included-grid > .tile-wash {
+      background-image: linear-gradient(180deg, transparent 25%, oklch(0.16 0.04 260 / .6) 55%, oklch(0.16 0.04 260 / .96)),
+        url("/assets/images/trash-week/step-4-960.webp");
+    }
+    .included-grid > .tile-route {
+      background-image: linear-gradient(180deg, transparent 25%, oklch(0.16 0.04 260 / .6) 55%, oklch(0.16 0.04 260 / .96)),
+        url("/assets/images/trash-week/step-3-960.webp");
+      background-position: center 70%;
     }
     .included-grid strong {
       display: block;
+      margin-top: 18px;
       font-family: var(--display);
       font-weight: 700;
       color: var(--heading-light);
       font-size: 1.1875rem;
       margin-bottom: 6px;
     }
+    .included-grid > .tile-wash strong,
+    .included-grid > .tile-route strong { font-size: 1.625rem; letter-spacing: -0.02em; }
     .included-grid p { color: var(--on-navy-muted); line-height: 1.55; margin: 0; font-size: 0.9375rem; }
-
-    .price-section { background: linear-gradient(180deg, var(--paper), oklch(0.955 0.01 210)); }
-    .price-layout {
+    .tile-icon {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-      gap: clamp(2rem, 5vw, 4.5rem);
-      align-items: center;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      margin-bottom: auto;
+      border-radius: 12px;
+      color: var(--gold);
+      background: oklch(0.78 0.14 85 / .12);
     }
-    .big-price {
-      margin: 0;
-      font-family: var(--display);
-      font-weight: 800;
-      color: var(--navy);
-      font-size: clamp(5.5rem, 13vw, 10rem);
-      line-height: .9;
-      letter-spacing: -0.02em;
+    .tile-icon svg { width: 22px; height: 22px; }
+
+    .price-section {
+      padding: clamp(2.5rem, 5vw, 4rem) 0 clamp(1rem, 2vw, 1.5rem);
+      background: linear-gradient(180deg, var(--paper), oklch(0.955 0.01 210));
     }
-    .big-price sup {
-      font-size: .35em;
-      top: -1.4em;
-      letter-spacing: 0;
+    #pricing { padding: clamp(3rem, 6vw, 5.5rem) 0; }
+    #pricing h2 { max-width: 23ch; margin-bottom: 16px; text-wrap: balance; }
+    .price-note, .price-fine { color: var(--muted); }
+    .price-fine { margin: 24px 0 0; font-size: .9375rem; }
+    .plans { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(14px,2vw,24px); margin-top: 40px; }
+    .plan {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      padding: clamp(20px,2.3vw,32px);
+      background: var(--card);
+      border: 2px solid var(--line);
+      border-radius: calc(var(--radius) + 6px);
+      box-shadow: 0 10px 24px oklch(0.24 0.05 258 / .05);
     }
-    .price-cadence {
-      display: block;
-      margin-top: 6px;
-      letter-spacing: 0;
-      word-spacing: .18em;
-      font-family: var(--display);
-      font-weight: 700;
-      font-size: clamp(1.25rem, 2.5vw, 1.75rem);
-      color: var(--green-press);
-    }
-    .price-terms { margin: 22px 0 28px; padding: 0; list-style: none; display: grid; gap: 10px; }
-    .price-terms li { display: flex; gap: 10px; align-items: baseline; color: var(--ink); font-weight: 600; }
+    .plan .crew { color: var(--muted); font-size: .875rem; font-weight: 700; margin: 0 0 12px; }
+    .plan h3 { font-size: clamp(1.375rem,2.15vw,1.875rem); line-height: 1.06; margin: 0; min-height: 2.12em; text-wrap: balance; letter-spacing: -.025em; }
+    .plan-rate { margin: 18px 0 0; font-weight: 600; font-size: 1rem; color: var(--muted); }
+    .plan-rate strong { font: 800 clamp(3rem,5vw,4.25rem)/1 var(--display); letter-spacing: -.05em; color: var(--navy); }
+    .price-terms { margin: 24px 0; padding: 20px 0 0; border-top: 1px dashed var(--line); list-style: none; display: grid; gap: 12px; }
+    .price-terms li { display: flex; gap: 10px; align-items: baseline; font-size: 1rem; line-height: 1.4; }
     .price-terms li::before { content: "✓"; color: var(--green-press); font-weight: 700; }
+    .plan-extra { margin: auto 0 20px; color: var(--muted); font-size: .9375rem; font-weight: 600; }
+    .plan .btn { border: 2px solid var(--green-press); }
+    .plan .secondary { color: var(--success); }
+    .plan .secondary:hover { background: var(--paper); }
+    .plan-combo { color: var(--on-navy); background: var(--navy); border-color: var(--gold); box-shadow: var(--shadow); }
+    .plan-combo .crew, .plan-combo .plan-rate, .plan-combo .plan-extra { color: var(--on-navy-muted); }
+    .plan-combo h3, .plan-combo strong { color: var(--heading-light); }
+    .plan-combo .price-terms { border-color: var(--muted); }
+    .plan-combo li::before { color: var(--gold); }
+    .popular { position: absolute; right: 20px; top: -16px; padding: 5px 16px; font: 800 .9rem/1.45 var(--display); background: var(--gold); color: var(--navy); border-radius: 999px; }
+    .signup-card .plan-note { color: var(--muted); margin: 8px 0 0; font-size: .9375rem; }
+    .signup-card .plan-quote { color: var(--navy); font-weight: 700; margin: 16px 0; }
+    .signup-card .summary-row strong { text-align: right; }
+    .ticket-includes li[hidden] { display: none; }
+    #payment-element { margin-block: 20px; }
+    @media (max-width: 799px) {
+      .plans { grid-template-columns: 1fr; gap: 28px; margin-top: 28px; }
+      .plan h3, .plan-extra { min-height: 0; }
+      .plan { padding: 26px 22px; }
+      .plan .crew { margin-bottom: 8px; }
+    }
 
     .signup-section { background: oklch(0.955 0.01 210); }
     .signup-layout {
@@ -1467,14 +1580,14 @@
       to { opacity: 1; transform: none; }
     }
     /* 2. Sign-up links carry an arrow that leans toward the form on hover. */
-    .btn[href="#signup"]:not(.nav-actions .btn)::after {
+    .btn:is([href="#pricing"], [href="#signup"]):not(.nav-actions .btn)::after {
       content: "\2192";
       display: inline-block;
       font-weight: 800;
       transition: transform .25s var(--ease);
     }
-    .btn[href="#signup"]:not(.nav-actions .btn):hover::after,
-    .btn[href="#signup"]:not(.nav-actions .btn):focus-visible::after { transform: translateX(4px); }
+    .btn:is([href="#pricing"], [href="#signup"]):not(.nav-actions .btn):hover::after,
+    .btn:is([href="#pricing"], [href="#signup"]):not(.nav-actions .btn):focus-visible::after { transform: translateX(4px); }
     /* 3. Day and option chips pop when chosen. */
     .js .price-builder .pb-chips input:checked + span,
     .js .choice input:checked + span { animation: chip-pop .34s var(--ease); }
@@ -1497,26 +1610,18 @@
     .js .price-section .reveal .price-terms li:nth-child(2), .js .price-section .reveal .price-terms li:nth-child(2)::before { transition-delay: .4s; }
     .js .price-section .reveal .price-terms li:nth-child(3), .js .price-section .reveal .price-terms li:nth-child(3)::before { transition-delay: .55s; }
     .js .price-section .reveal .price-terms li:nth-child(4), .js .price-section .reveal .price-terms li:nth-child(4)::before { transition-delay: .7s; }
-    /* 6. "What you get" rules draw left to right. */
-    .js .included-grid > div { position: relative; border-top-color: transparent; }
-    .js .included-grid > div::before {
-      content: "";
-      position: absolute;
-      top: -1px;
-      left: 0;
-      right: 0;
-      height: 1px;
-      background: oklch(1 0 0 / .14);
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform .8s var(--ease);
+    /* 6. "What you get" tiles rise in, staggered. */
+    .js .included-grid > div {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .6s var(--ease), transform .6s var(--ease);
     }
-    .js .included.is-in .included-grid > div::before { transform: scaleX(1); }
-    .js .included-grid > div:nth-child(2)::before { transition-delay: .1s; }
-    .js .included-grid > div:nth-child(3)::before { transition-delay: .2s; }
-    .js .included-grid > div:nth-child(4)::before { transition-delay: .3s; }
-    .js .included-grid > div:nth-child(5)::before { transition-delay: .4s; }
-    .js .included-grid > div:nth-child(6)::before { transition-delay: .5s; }
+    .js .included.is-in .included-grid > div { opacity: 1; transform: none; }
+    .js .included-grid > div:nth-child(2) { transition-delay: .07s; }
+    .js .included-grid > div:nth-child(3) { transition-delay: .14s; }
+    .js .included-grid > div:nth-child(4) { transition-delay: .21s; }
+    .js .included-grid > div:nth-child(5) { transition-delay: .28s; }
+    .js .included-grid > div:nth-child(6) { transition-delay: .35s; }
 
     @keyframes rise-in {
       from { opacity: 0; transform: translateY(22px); }
@@ -1545,11 +1650,12 @@
       .js .hero .price-stamp, .js .price-builder .pb-chips input:checked + span, .price-builder .pb-amount.is-bumping,
       .js .choice input:checked + span, .js .stepper li.is-done .dot::after { animation: none; }
       .js .price-section .reveal .price-terms li, .js .price-section .reveal .price-terms li::before,
-      .js .included-grid > div::before { transition-delay: 0s !important; }
+      .js .included-grid > div { opacity: 1; transform: none; transition-delay: 0s !important; }
+      .js .mobile-cta { transition: none; }
     }
 
     @media (max-width: 980px) {
-      .hero-grid, .price-layout, .signup-layout {
+      .hero-grid, .signup-layout {
         grid-template-columns: 1fr;
       }
       .signup-aside { position: static; order: 2; }
@@ -1564,7 +1670,10 @@
         font-weight: 700;
         text-align: center;
       }
-      .included-grid { grid-template-columns: 1fr 1fr; }
+      .included-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "wash wash" "odor curb" "insured stars" "route route";
+      }
       .hero-card { max-width: 520px; margin-top: 40px; }
       .price-stamp { right: -12px; top: -48px; }
     }
@@ -1594,9 +1703,10 @@
       }
       .js .hero .price-stamp { animation-name: stamp-band; }
       .hero .price-stamp:hover { transform: none; }
-      .included-grid, .field-grid, .choice-grid, .choice-grid.three {
+      .field-grid, .choice-grid, .choice-grid.three {
         grid-template-columns: 1fr;
       }
+      .price-terms { grid-template-columns: 1fr; }
       .choice-grid.seven { grid-template-columns: repeat(auto-fit, minmax(102px, 1fr)); }
       .signup-card { padding: 20px; }
       .step-nav { flex-wrap: wrap-reverse; }
@@ -1609,6 +1719,7 @@
       .footer-inner { align-items: flex-start; flex-direction: column; }
     }
 
+    .mobile-cta { display: none; }
     @media (max-width: 820px) {
       .nav {
         min-height: 76px;
@@ -1632,11 +1743,42 @@
         box-shadow: 0 24px 40px oklch(0.12 0.04 260 / .4);
         transform: translateY(-8px);
         opacity: 0;
+        visibility: hidden;
         pointer-events: none;
-        transition: opacity .2s var(--ease), transform .2s var(--ease);
+        /* visibility flips after the fade so closed links leave the tab order without cutting the animation */
+        transition: opacity .25s var(--ease), transform .25s var(--ease), visibility 0s linear .25s;
       }
-      .nav-menu.is-open { transform: none; opacity: 1; pointer-events: auto; }
+      .nav-menu.is-open {
+        transform: none; opacity: 1; visibility: visible; pointer-events: auto;
+        transition: opacity .25s var(--ease), transform .25s var(--ease), visibility 0s;
+      }
       .nav-menu a { min-height: 48px; padding: 12px 14px; font-size: 1rem; }
+
+      /* Thumb-zone signup bar: appears after the hero, hides once the signup form is reached. */
+      .js .mobile-cta {
+        position: fixed;
+        z-index: 30;
+        left: 12px;
+        right: 12px;
+        bottom: max(12px, env(safe-area-inset-bottom));
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 10px 10px 10px 18px;
+        border-radius: 999px;
+        background: var(--navy-deep);
+        border: 1px solid oklch(1 0 0 / .1);
+        box-shadow: 0 16px 40px oklch(0.12 0.04 260 / .45);
+        color: var(--on-navy-muted);
+        transform: translateY(140%);
+        visibility: hidden;
+        transition: transform .5s var(--ease), visibility 0s linear .5s;
+      }
+      .js .mobile-cta.is-shown { transform: none; visibility: visible; transition-delay: 0s; }
+      .mobile-cta p { margin: 0; font-size: .8125rem; line-height: 1.25; white-space: nowrap; }
+      .mobile-cta p strong { display: block; font-family: var(--display); font-size: 1.125rem; color: var(--heading-light); }
+      .mobile-cta .btn { min-height: 48px; padding-inline: 22px; white-space: nowrap; }
     }
 
     @media (max-width: 560px) {
@@ -1679,7 +1821,7 @@
         </nav>
         <div class="nav-actions">
           <a class="phone-link" href="tel:8439553132">843-955-3132</a>
-          <a class="btn" href="#signup"><span class="label-long">Start Service</span><span class="label-short">Sign Up</span></a>
+          <a class="btn" href="#pricing"><span class="label-long">Start Service</span><span class="label-short">Plans</span></a>
           <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu">
             <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
             <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
@@ -1693,10 +1835,10 @@
         <div class="container hero-grid">
           <div>
             <p class="eyebrow rise">A Charleston service team</p>
-            <h1 id="hero-title" class="rise rise-2">Charleston bin cleaning and trash can valet in one weekly service.</h1>
-            <p class="hero-copy rise rise-3">The Bin Boy and Trash Day Made Easy have teamed up to help homes, businesses, and properties keep trash areas cleaner, easier, and more reliable every week.</p>
+            <h1 id="hero-title" class="rise rise-2">Charleston bin cleaning <span class="h1-accent">&amp; trash can valet.</span></h1>
+            <p class="hero-copy rise rise-3">Choose monthly washing from The Bin Boy, weekly curbside service from Trash Day Made Easy, or both. Plans start at $25 a month.</p>
             <div class="hero-actions rise rise-4">
-              <a class="btn" href="#signup">Sign Up For $70/Month</a>
+              <a class="btn" href="#pricing">Compare Plans</a>
               <a class="btn on-navy-secondary" href="#offer">See What Is Included</a>
             </div>
             <div class="hero-note rise rise-4" aria-label="Service highlights">
@@ -1715,9 +1857,17 @@
                 <img src="/logo-nav.jpg" alt="Trash Day Made Easy logo" width="482" height="97" loading="lazy" class="tdme">
               </a>
             </div>
-            <h2 id="pb-title" class="pb-title">Your price in three taps</h2>
+            <h2 id="pb-title" class="pb-title">Price your plan</h2>
             <fieldset class="pb-step">
-              <legend><span class="pb-num" aria-hidden="true">1</span>How many bins?</legend>
+              <legend><span class="pb-num" aria-hidden="true">1</span>Which service?</legend>
+              <div class="pb-chips pb-plans">
+                <label><input type="radio" name="quote_plan" value="wash" aria-label="Monthly Trash Bin Washing"><span>Washing</span></label>
+                <label><input type="radio" name="quote_plan" value="valet" aria-label="Weekly Trash Valet"><span>Valet</span></label>
+                <label><input type="radio" name="quote_plan" value="combo" aria-label="Combo Service" checked><span>Combo</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="pb-step">
+              <legend><span class="pb-num" aria-hidden="true">2</span>How many bins?</legend>
               <div class="pb-chips">
                   <label><input type="radio" name="quote_bins" value="1" checked><span>1</span></label>
                   <label><input type="radio" name="quote_bins" value="2"><span>2</span></label>
@@ -1726,7 +1876,7 @@
               </div>
             </fieldset>
             <fieldset class="pb-step">
-              <legend><span class="pb-num" aria-hidden="true">2</span>What day is your trash day?</legend>
+              <legend><span class="pb-num" aria-hidden="true">3</span>What’s your trash day?</legend>
               <div class="pb-chips">
                   <label><input type="radio" name="quote_day" value="Monday"><span>Mon</span></label>
                   <label><input type="radio" name="quote_day" value="Tuesday"><span>Tue</span></label>
@@ -1739,7 +1889,7 @@
               </div>
             </fieldset>
             <div class="pb-step">
-              <label class="pb-label" for="pb-town"><span class="pb-num" aria-hidden="true">3</span>Where are your bins?</label>
+              <label class="pb-label" for="pb-town"><span class="pb-num" aria-hidden="true">4</span>Where are your bins?</label>
               <select id="pb-town" name="quote_town">
                 <option value="">Choose your area</option>
                 <option>Charleston</option>
@@ -1753,28 +1903,75 @@
               </select>
             </div>
             <div class="pb-result" aria-live="polite">
-              <p class="pb-kicker pb-rule">2 bins included &ndash; $5 for each additional bin</p>
+              <p class="pb-kicker pb-rule" data-quote-rule>Combo Service &middot; flat rate per property</p>
               <p class="pb-price"><span class="pb-amount" data-quote-amount>$70</span> <span class="pb-per" data-quote-per>/ month</span></p>
-              <p class="pb-math" data-quote-math>$70 base &middot; your 1 bin is covered</p>
+              <p class="pb-math" data-quote-math>Weekly valet and monthly washing</p>
               <ul class="pb-summary">
                 <li>Bins: <strong data-quote-bins>1</strong></li>
                 <li data-quote-day-row hidden>Trash day: <strong data-quote-day></strong></li>
                 <li data-quote-town-row hidden>Area: <strong data-quote-town></strong></li>
               </ul>
               <p class="pb-area" data-quote-area hidden></p>
-              <p class="pb-fine">$0 today &middot; billed on the 1st after approval &middot; no contract</p>
+              <p class="pb-fine">$0 at signup &middot; Billing starts on your approved date.</p>
             </div>
             <div class="pb-actions">
               <a class="btn" href="#signup" data-quote-book>Book Now</a>
-              <a class="pb-sms" data-quote-sms href="sms:+18439553132?&amp;body=Hi!%20I'd%20like%20weekly%20bin%20valet%20%2B%20monthly%20bin%20washing%20for%201%20bin.%20(%2470%20per%20month)">Or text this quote to us: <span class="pb-phone">843-955-3132</span></a>
+              <a class="pb-sms" data-quote-sms href="sms:+18439553132?&amp;body=Hi!%20I'd%20like%20Combo%20Service%20for%201%20bin.%20(%2470%20per%20month)">Text your quote to <span class="pb-phone">843-955-3132</span></a>
             </div>
-            <div class="price-stamp" aria-label="$70 per month, 2 bins included, $5 for each additional bin">
+            <div class="price-stamp" aria-label="Combo Service, $70 per month">
               <div>
                 <strong>$70</strong>
-                <span>per month &middot; 2 bins included</span>
+                <span>per month for the Combo Service</span>
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="price-section on-light" aria-labelledby="pricing-title">
+        <div class="container">
+          <p class="eyebrow">Monthly plans</p>
+          <h2 id="pricing-title">Which chores can we take off your list?</h2>
+          <p class="price-note">Prices are per property. Pay $0 at signup. Pause or cancel anytime.</p>
+          <div class="plans">
+            <article class="plan reveal">
+              <p class="crew">The Bin Boy</p>
+              <h3>Monthly Trash Bin Washing</h3>
+              <p class="plan-rate"><strong>$25</strong> /month</p>
+              <ul class="price-terms">
+                <li>Monthly washing and sanitization</li>
+                <li>One trash bin included</li>
+              </ul>
+              <p class="plan-extra">$5/month for each additional bin</p>
+              <a class="btn secondary" href="#signup" data-plan="wash" aria-label="Get Started with Monthly Trash Bin Washing">Get Started</a>
+            </article>
+            <article class="plan reveal">
+              <p class="crew">Trash Day Made Easy</p>
+              <h3>Weekly Trash Valet</h3>
+              <p class="plan-rate"><strong>$49</strong> /month</p>
+              <ul class="price-terms">
+                <li>Roll-out before weekly pickup</li>
+                <li>Roll-in after collection</li>
+                <li>Two bins included</li>
+              </ul>
+              <p class="plan-extra">$5/month for each additional bin</p>
+              <a class="btn secondary" href="#signup" data-plan="valet" aria-label="Get Started with Weekly Trash Valet">Get Started</a>
+            </article>
+            <article class="plan reveal plan-combo">
+              <span class="popular">Most Popular</span>
+              <p class="crew">Both local crews</p>
+              <h3>Combo Service</h3>
+              <p class="plan-rate"><strong>$70</strong> /month</p>
+              <ul class="price-terms">
+                <li>Weekly trash valet</li>
+                <li>Monthly washing and sanitization</li>
+                <li>Both services in one subscription</li>
+              </ul>
+              <p class="plan-extra">Flat monthly rate per property</p>
+              <a class="btn" href="#signup" data-plan="combo" aria-label="Get Started with Combo Service">Get Started</a>
+            </article>
+          </div>
+          <p class="price-fine">We check your service address first. Monthly billing begins on your approved start date.</p>
         </div>
       </section>
 
@@ -1796,6 +1993,7 @@
 
           <figure class="proof-feature reveal">
             <p class="proof-before"><span>Before</span> <s>Fly larva in the bins every summer</s></p>
+            <p class="proof-after"><span>After</span> <em>A maggot-free summer</em></p>
             <blockquote>
               <p>&ldquo;Thanks so much for the wonderful job. Our bin smells so fresh. We have been plagued with disgusting fly larva throughout the summer months in the past, so I am looking forward to <mark>a maggot-free summer</mark> with your wonderful service.&rdquo;</p>
             </blockquote>
@@ -1809,6 +2007,7 @@
             <li>
               <figure>
                 <p class="proof-before"><span>Before</span> <s>Resident complaints about trash</s></p>
+                <p class="proof-after"><span>After</span> <em>Reduced resident complaints about trash almost entirely</em></p>
                 <blockquote><p>&ldquo;Trash Day Made Easy has <mark>reduced resident complaints about trash almost entirely</mark>. The photo confirmation gives us the accountability we never had with our last vendor.&rdquo;</p></blockquote>
                 <figcaption class="proof-who">
                   <strong>Property manager, Charleston multifamily</strong>
@@ -1819,6 +2018,7 @@
             <li>
               <figure>
                 <p class="proof-before"><span>Before</span> <s>Bins between guests</s></p>
+                <p class="proof-after"><span>After</span> <em>Guests stopped mentioning it</em></p>
                 <blockquote><p>&ldquo;For our STR properties, having trash and bins handled between guests was always a pain point. This service removed it completely. <mark>Guests stopped mentioning it</mark>, in a good way.&rdquo;</p></blockquote>
                 <figcaption class="proof-who">
                   <strong>Short-term rental operator, Charleston</strong>
@@ -1829,6 +2029,7 @@
             <li>
               <figure>
                 <p class="proof-before"><span>Before</span> <s>Dirty, smelly recycle bins</s></p>
+                <p class="proof-after"><span>After</span> <em>Easy peasy process, too</em></p>
                 <blockquote><p>&ldquo;So pleased with the cleaning and deodorizing of our garbage and recycle bins by The Bin Boy! <mark>Easy peasy process, too!</mark> Will use them again for sure! Thank you!&rdquo;</p></blockquote>
                 <figcaption class="proof-who">
                   <strong>The Bin Boy customer</strong>
@@ -1839,8 +2040,8 @@
           </ul>
 
           <div class="proof-cta reveal">
-            <p><strong>Your trash day could be next.</strong> $70/month for both crews with 2 bins included. $0 today, no contract.</p>
-            <a class="btn" href="#signup">Start My Service</a>
+            <p><strong>Your trash day could be next.</strong> Plans from $25/month. $0 at signup. No contract.</p>
+            <a class="btn" href="#pricing">Start My Service</a>
           </div>
         </div>
       </section>
@@ -1850,8 +2051,8 @@
           <div class="trash-week" data-role="trash-week">
             <div class="section-head tw-head reveal">
               <p class="eyebrow">How it works</p>
-              <h2 id="service-title">Two local crews. One cleaner weekly routine.</h2>
-              <p>Your Trash Day Team combines reliable <a href="/trash-can-valet-charleston/">weekly bin roll-out and roll-in service</a> from Trash Day Made Easy with <a href="/bin-cleaning-charleston/">monthly bin washing</a> from The Bin Boy. Built for people who want a dependable recurring service, clear communication, and a cleaner-looking property without adding another chore.</p>
+              <h2 id="service-title">A week with Combo Service.</h2>
+              <p>Our Combo Service pairs <a href="/trash-can-valet-charleston/">weekly bin roll-out and roll-in service</a> from Trash Day Made Easy with <a href="/bin-cleaning-charleston/">monthly bin washing</a> from The Bin Boy. Built for people who want a dependable recurring service, clear communication, and a cleaner-looking property without adding another chore.</p>
             </div>
 
             <figure class="tw-scene reveal" data-step="1">
@@ -1893,41 +2094,21 @@
             </ol>
 
             <div class="tw-cta reveal">
-              <a class="btn" href="#signup">Put My Bins On The Route</a>
-              <p>$70/month with 2 bins included &middot; $0 today &middot; no contract</p>
+              <a class="btn" href="#pricing">Compare Plans</a>
+              <p>Combo $70/month &middot; $0 at signup &middot; no contract</p>
             </div>
           </div>
 
           <div class="included reveal">
             <h3>What you get</h3>
             <div class="included-grid" aria-label="Service benefits">
-              <div><strong>Cleaner bins</strong><p>Monthly washing removes buildup, grime, and trash residue.</p></div>
-              <div><strong>Less odor</strong><p>Cleaner cans and timely movement keep trash areas fresher.</p></div>
-              <div><strong>Reliable trash days</strong><p>Weekly roll-out and roll-in keeps bins where they need to be.</p></div>
-              <div><strong>Better curb appeal</strong><p>Bins spend less time sitting out; trash zones look cared for.</p></div>
-              <div><strong>Licensed and insured</strong><p>Local crews with the coverage property owners expect.</p></div>
-              <div><strong>Five-star reviewed</strong><p>Backed by the reputation both brands have built locally.</p></div>
+              <div class="tile-wash"><strong>Cleaner bins</strong><p>Monthly washing removes buildup, grime, and trash residue.</p></div>
+              <div class="tile-odor"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"/></svg></span><strong>Less odor</strong><p>Cleaner cans and timely movement keep trash areas fresher.</p></div>
+              <div class="tile-route"><strong>Reliable trash days</strong><p>Weekly roll-out and roll-in keeps bins where they need to be.</p></div>
+              <div class="tile-curb"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><strong>Better curb appeal</strong><p>Bins spend less time sitting out; trash zones look cared for.</p></div>
+              <div class="tile-insured"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><strong>Licensed and insured</strong><p>Local crews with the coverage property owners expect.</p></div>
+              <div class="tile-stars"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span><strong>Five-star reviewed</strong><p>Backed by the reputation both brands have built locally.</p></div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="price-section on-light" aria-labelledby="pricing-title">
-        <div class="container price-layout">
-          <div class="reveal">
-            <p class="big-price">$70<span class="price-cadence">per month</span></p>
-          </div>
-          <div class="reveal">
-            <p class="eyebrow">Simple pricing</p>
-            <h2 id="pricing-title">One simple price for the combined service.</h2>
-            <ul class="price-terms">
-              <li>2 bins included, $5/month for each additional bin</li>
-              <li>Weekly bin roll-out and roll-in service</li>
-              <li>Monthly bin washing by The Bin Boy</li>
-              <li>Auto-billed on the 1st of each month after approval</li>
-              <li>No service contract, cancel or pause anytime</li>
-            </ul>
-            <a class="btn" href="#signup">Reserve Your Service</a>
           </div>
         </div>
       </section>
@@ -1940,7 +2121,7 @@
                 <span class="ticket-kicker">Work order</span>
                 <span class="ticket-no" data-role="ticket-no"></span>
               </div>
-              <p class="ticket-title">Your Trash Day Plan</p>
+              <p class="ticket-title" data-t="plan">Combo Service</p>
               <dl class="ticket-rows">
                 <div><dt>Service address</dt><dd data-t="address" class="is-empty">Add in step 1</dd></div>
                 <div><dt>Bins</dt><dd data-t="bins" class="is-empty">&mdash;</dd></div>
@@ -1954,16 +2135,16 @@
                 <p class="ticket-note">Start date is confirmed when your account is approved.</p>
               </div>
               <ul class="ticket-includes">
-                <li>Bins rolled out before pickup</li>
-                <li>Bins brought back after collection</li>
-                <li>Full bin wash once a month by The Bin Boy</li>
+                <li data-includes="valet">Bins rolled out before pickup</li>
+                <li data-includes="valet">Bins brought back after collection</li>
+                <li data-includes="wash">Full bin wash once a month by The Bin Boy</li>
               </ul>
               <div class="ticket-perf" aria-hidden="true"></div>
               <dl class="ticket-total">
                 <div><dt>Monthly</dt><dd data-t="total">$70</dd></div>
                 <div class="due-today"><dt>Due today</dt><dd>$0</dd></div>
               </dl>
-              <p class="ticket-fine">Billed on the 1st after approval. No contract. Pause or cancel anytime.</p>
+              <p class="ticket-fine">Monthly billing starts on your approved service date. No contract. Pause or cancel anytime.</p>
               <div class="ticket-stamp" aria-hidden="true"><span>Submitted</span></div>
             </div>
             <figure class="ticket-quote">
@@ -1976,7 +2157,7 @@
             <div class="wizard-head">
               <p class="eyebrow">Start service</p>
               <h2 id="signup-title">Get on the route in three quick steps.</h2>
-              <p class="wizard-sub">Takes about two minutes. Nothing is charged today.</p>
+              <p class="wizard-sub">We’ll confirm your address before service starts.</p>
               <ol class="stepper" aria-label="Signup steps">
                 <li data-dot="1"><span class="dot">1</span><span class="dot-label">Your bins</span></li>
                 <li data-dot="2"><span class="dot">2</span><span class="dot-label">Your info</span></li>
@@ -1987,6 +2168,15 @@
 
             <div class="form-section step" data-step="1">
               <h3 tabindex="-1">Where are the bins?</h3>
+              <div class="field full">
+                <label for="plan">Service plan *</label>
+                <select id="plan" name="plan" aria-describedby="plan-note">
+                  <option value="wash">Monthly Trash Bin Washing · $25/month</option>
+                  <option value="valet">Weekly Trash Valet · $49/month</option>
+                  <option value="combo" selected>Combo Service · $70/month</option>
+                </select>
+                <p id="plan-note" class="plan-note"></p>
+              </div>
               <div id="properties">
                 <fieldset class="property-block" data-suffix="">
                   <div class="property-head">
@@ -1994,7 +2184,7 @@
                   </div>
                   <div class="field-grid">
                     <div class="field full">
-                      <label for="address">Service Address *</label>
+                      <label for="address">Service Address, City &amp; ZIP *</label>
                       <input id="address" name="address" autocomplete="street-address" required>
                       <div class="field-error" id="err-address"></div>
                     </div>
@@ -2004,7 +2194,7 @@
                       <div class="field-error" id="err-number_of_bins"></div>
                     </div>
                     <div class="field">
-                      <label for="notes">Gate Code or Notes</label>
+                      <label for="notes">Special Service Instructions</label>
                       <input id="notes" name="notes" autocomplete="off">
                     </div>
                   </div>
@@ -2052,6 +2242,7 @@
                   </div>
                 </fieldset>
               </div>
+              <p id="plan-quote" class="plan-quote" aria-live="polite"></p>
               <button type="button" id="add-property" class="add-property">+ Add Another Property</button>
               <div class="step-nav">
                 <button type="button" class="btn step-next" data-go="2">Continue</button>
@@ -2070,11 +2261,16 @@
                   </div>
                 </div>
                 <div class="field">
-                  <label for="name">Name *</label>
-                  <input id="name" name="name" autocomplete="name" required>
-                  <div class="field-error" id="err-name"></div>
+                  <label for="first_name">First Name *</label>
+                  <input id="first_name" name="first_name" autocomplete="given-name" maxlength="80" required>
+                  <div class="field-error" id="err-first_name"></div>
                 </div>
                 <div class="field">
+                  <label for="last_name">Last Name *</label>
+                  <input id="last_name" name="last_name" autocomplete="family-name" maxlength="80" required>
+                  <div class="field-error" id="err-last_name"></div>
+                </div>
+                <div class="field full">
                   <label for="company_name">Company or Property Name</label>
                   <input id="company_name" name="company_name" autocomplete="organization">
                 </div>
@@ -2090,6 +2286,12 @@
                 </div>
               </div>
               <p class="step-reassure">We use this to confirm your route and send service updates. If you get interrupted before finishing, we may call or email to help you finish signing up.</p>
+              <p class="plan-quote" id="consent-summary"></p>
+              <label class="consent-box">
+                <input id="billing_consent" name="billing_consent" type="checkbox" required aria-describedby="err-billing_consent">
+                <span>I authorize Your Trash Day Team to save my card with Stripe and automatically charge <span id="consent-amount">$70</span> each month starting on my approved service date. Service continues until I ask to pause or cancel.</span>
+              </label>
+              <div class="field-error" id="err-billing_consent"></div>
               <div class="step-nav">
                 <button type="button" class="step-back" data-go="1">Back</button>
                 <button type="button" class="btn step-next" data-go="3">Continue to secure card</button>
@@ -2099,48 +2301,16 @@
             <div class="form-section step" data-step="3">
               <h3 tabindex="-1">Secure your spot. $0 today.</h3>
               <div class="payment-summary">
-                <div class="summary-row"><span>Monthly plan</span><strong>$70/month per property, 2 bins included + $5/month each additional bin</strong></div>
+                <div class="summary-row"><span>Plan</span><strong id="summary-plan"></strong></div>
                 <div class="summary-row"><span>Properties</span><strong id="summary-count">1</strong></div>
+                <div class="summary-row" id="extra-row"><span>Additional bins</span><strong id="summary-extra"></strong></div>
                 <div class="summary-row"><span>Monthly total</span><strong id="summary-total">$70/month</strong></div>
-                <div class="summary-row"><span>Includes</span><strong>Weekly valet plus monthly wash</strong></div>
-                <div class="summary-row"><span>Billing</span><strong>Auto-billed on the 1st</strong></div>
-                <div class="summary-row"><span>Today</span><strong>$0 pending approval</strong></div>
+                <div class="summary-row"><span>Due today</span><strong>$0</strong></div>
               </div>
-
-              <div class="field-grid" style="margin-top:16px;">
-                <div class="field">
-                  <label for="name_on_card">Name on Card *</label>
-                  <input id="name_on_card" name="name_on_card" autocomplete="cc-name" required>
-                  <div class="field-error" id="err-name_on_card"></div>
-                </div>
-                <div class="field">
-                  <label for="billing_zip">Billing ZIP *</label>
-                  <input id="billing_zip" name="billing_zip" inputmode="numeric" autocomplete="postal-code" required>
-                  <div class="field-error" id="err-billing_zip"></div>
-                </div>
-                <div class="field full">
-                  <label for="card-number-element">Card Number *</label>
-                  <div id="card-number-element" class="stripe-card-element"></div>
-                  <div class="field-error" id="err-card-number"></div>
-                </div>
-                <div class="field">
-                  <label for="card-expiry-element">Expiration *</label>
-                  <div id="card-expiry-element" class="stripe-card-element"></div>
-                  <div class="field-error" id="err-card-expiry"></div>
-                </div>
-                <div class="field">
-                  <label for="card-cvc-element">CVC *</label>
-                  <div id="card-cvc-element" class="stripe-card-element"></div>
-                  <div class="field-error" id="err-card-cvc"></div>
-                </div>
-              </div>
-
-              <label class="consent-box">
-                <input id="billing_consent" name="billing_consent" type="checkbox" required>
-                <span>I authorize Your Trash Day Team, The Bin Boy, and Trash Day Made Easy to securely store my credit card with Stripe and charge it <span id="consent-amount">$70</span> on the 1st of each month after my account is approved. I understand there is no service contract and service continues until I ask to pause or cancel.</span>
-              </label>
-              <div class="field-error" id="err-billing_consent"></div>
-              <p class="fine-print">Stripe securely handles card details. This site stores only Stripe customer references and safe card display details like brand and last four digits.</p>
+              <p>Your payment method will be securely saved, but you will not be charged until we confirm that your address is within our service area and approve your service enrollment.</p>
+              <p class="fine-print">Monthly billing begins on your approved service date. Pause or cancel anytime by calling <a href="tel:8439553132">843-955-3132</a>.</p>
+              <div id="payment-element" aria-label="Credit or debit card"></div>
+              <p class="fine-print">Stripe securely handles your card details.</p>
               <div class="step-nav">
                 <button type="button" class="step-back" data-go="2">Back</button>
                 <button id="submit-btn" class="btn" type="submit">Submit For Approval</button>
@@ -2152,7 +2322,7 @@
               <ol class="done-steps">
                 <li><span><strong>We review your address.</strong> We confirm it is in our service area.</span></li>
                 <li><span><strong>We contact you to confirm details.</strong> Bin location, gate codes, and your start date.</span></li>
-                <li><span><strong>Service starts.</strong> Your card is billed on the 1st only after approval.</span></li>
+                <li><span><strong>Service starts.</strong> Monthly billing begins on your approved service date.</span></li>
               </ol>
               <p class="done-help">Questions? Call <a href="tel:8439553132">843-955-3132</a>.</p>
             </div>
@@ -2162,6 +2332,11 @@
         </div>
       </section>
     </main>
+
+    <div class="mobile-cta" data-role="mobile-cta">
+      <p><strong>From $25/month</strong>$0 at signup</p>
+      <a class="btn" href="#pricing">View Plans</a>
+    </div>
 
     <footer class="footer">
       <div class="container footer-inner">
@@ -2179,6 +2354,7 @@
     </footer>
   </div>
 
+  <script src="/assets/js/plans.js?v=1"></script>
   <script>
     (function () {
       var toggle = document.querySelector('.nav-toggle');
@@ -2220,20 +2396,42 @@
       var summaryCount = document.getElementById('summary-count');
       var summaryTotal = document.getElementById('summary-total');
       var consentAmount = document.getElementById('consent-amount');
+      var pricing = window.TrashPricing;
+      var plan = document.getElementById('plan');
+      var requested = new URLSearchParams(location.search).get('plan');
+      if (Object.hasOwn(pricing.plans, requested)) plan.value = requested;
+      document.querySelectorAll('[data-plan], [data-quote-book]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (ticketFrozen || submitting || pendingSetup) return;
+          goToStep(1, {silent: true});
+          if (link.hasAttribute('data-quote-book')) {
+            var builder = link.closest('[data-quote]');
+            plan.value = builder.querySelector('[name="quote_plan"]:checked').value;
+            var bins = builder.querySelector('[name="quote_bins"]:checked').value;
+            var formBins = byName('number_of_bins');
+            if (bins !== '4' || Number(formBins.value) < 4) formBins.value = bins;
+            var day = builder.querySelector('[name="quote_day"]:checked');
+            if (day) {
+              form.querySelectorAll('[name="trash_pickup_day"]').forEach(function (radio) {
+                radio.checked = radio.value === day.value;
+              });
+            }
+            var first = bins === '4' ? formBins : byName('address');
+            first.focus({preventScroll: true});
+          } else {
+            plan.value = link.dataset.plan;
+          }
+          plan.dispatchEvent(new Event('change', {bubbles: true}));
+        });
+      });
       var propertyCounter = 1;
       var DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
       var todayISO = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
       var stripe;
-      var cardNumber;
-      var cardExpiry;
-      var cardCvc;
+      var elements, payment, pendingSetup, preparedBody;
+      var submitting = false;
       var submissionId = createSubmissionId();
-      var pendingPaymentMethodId = '';
-      var cardState = {
-        number: {complete: false},
-        expiry: {complete: false},
-        cvc: {complete: false}
-      };
+      var generation = 0;
 
       var reveals = document.querySelectorAll('.reveal');
       if ('IntersectionObserver' in window) {
@@ -2248,6 +2446,23 @@
         reveals.forEach(function (el) { io.observe(el); });
       } else {
         reveals.forEach(function (el) { el.classList.add('is-in'); });
+      }
+
+      // Offer a shortcut back to the plans while reading reviews and service details.
+      var mobileCta = document.querySelector('[data-role="mobile-cta"]');
+      var pricingEl = document.getElementById('pricing');
+      var signupEl = document.getElementById('signup');
+      if (mobileCta && pricingEl && signupEl && 'IntersectionObserver' in window) {
+        var syncCta = function () {
+          var show = pricingEl.getBoundingClientRect().bottom <= 0 &&
+            signupEl.getBoundingClientRect().top >= window.innerHeight;
+          mobileCta.classList.toggle('is-shown', show);
+          mobileCta.inert = !show; // keep the off-screen button out of the tab order
+        };
+        syncCta();
+        var ctaObserver = new IntersectionObserver(syncCta);
+        ctaObserver.observe(pricingEl);
+        ctaObserver.observe(signupEl);
       }
 
       function byName(name) {
@@ -2268,11 +2483,12 @@
         if (window.crypto && typeof window.crypto.randomUUID === 'function') {
           return window.crypto.randomUUID();
         }
-        return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (char) {
-          var random = Math.floor(Math.random() * 16);
-          var value = char === 'x' ? random : (random & 0x3) | 0x8;
-          return value.toString(16);
-        });
+        var bytes = window.crypto.getRandomValues(new Uint8Array(16));
+        bytes[6] = (bytes[6] & 15) | 64;
+        bytes[8] = (bytes[8] & 63) | 128;
+        return Array.from(bytes, function (b, i) {
+          return ([4, 6, 8, 10].includes(i) ? '-' : '') + b.toString(16).padStart(2, '0');
+        }).join('');
       }
 
       function setError(name, message) {
@@ -2285,14 +2501,6 @@
       function setChoiceError(name, message) {
         var err = document.getElementById('err-' + name);
         if (err) err.textContent = message || '';
-      }
-
-      function setCardError(key, message) {
-        var id = key === 'number' ? 'card-number' : key === 'expiry' ? 'card-expiry' : 'card-cvc';
-        var err = document.getElementById('err-' + id);
-        var mount = document.getElementById(id + '-element');
-        if (err) err.textContent = message || '';
-        if (mount) mount.classList.toggle('stripe-error', !!message);
       }
 
       function showStatus(type, message) {
@@ -2347,9 +2555,9 @@
           + '<div class="property-head"><span class="property-title">Property ' + n + '</span>'
           + '<button type="button" class="remove-property">Remove</button></div>'
           + '<div class="field-grid">'
-          + '<div class="field full"><label for="address' + sfx + '">Service Address *</label><input id="address' + sfx + '" name="address' + sfx + '" autocomplete="off" required><div class="field-error" id="err-address' + sfx + '"></div></div>'
+          + '<div class="field full"><label for="address' + sfx + '">Service Address, City &amp; ZIP *</label><input id="address' + sfx + '" name="address' + sfx + '" autocomplete="off" required><div class="field-error" id="err-address' + sfx + '"></div></div>'
           + '<div class="field"><label for="number_of_bins' + sfx + '">Number of Bins *</label><input id="number_of_bins' + sfx + '" name="number_of_bins' + sfx + '" type="number" min="1" max="30" inputmode="numeric" required><div class="field-error" id="err-number_of_bins' + sfx + '"></div></div>'
-          + '<div class="field"><label for="notes' + sfx + '">Gate Code or Notes</label><input id="notes' + sfx + '" name="notes' + sfx + '" autocomplete="off"></div>'
+          + '<div class="field"><label for="notes' + sfx + '">Special Service Instructions</label><input id="notes' + sfx + '" name="notes' + sfx + '" autocomplete="off"></div>'
           + '</div>'
           + '<div class="field full"><span class="field-label">Trash Day *</span><div class="choice-grid seven">' + dayChips('trash_pickup_day' + sfx) + '</div><div class="field-error" id="err-trash_pickup_day' + sfx + '"></div></div>'
           + '<div class="field full"><span class="field-label">Recycling</span><div class="choice-grid">'
@@ -2372,20 +2580,35 @@
         });
       }
 
-      // Monthly total across every property, priced by its own bin count.
-      function monthlyTotal() {
-        return blocks().reduce(function (sum, block) {
-          var binsIn = block.querySelector('input[name^="number_of_bins"]');
-          return sum + window.ytdtPropertyPrice(binsIn ? binsIn.value : '');
-        }, 0);
+      function estimate() {
+        return pricing.quote(plan.value, blocks().map(function (block) {
+          var bins = Number(value('number_of_bins' + blockSuffix(block)));
+          return Number.isInteger(bins) && bins >= 1 && bins <= 30 ? bins : 1;
+        }));
       }
 
       function updateTotals() {
         var count = blocks().length;
-        var total = monthlyTotal();
+        var service = pricing.plans[plan.value];
+        var price = estimate();
+        var cost = '$' + price.total / 100;
+        var extra = price.additional + ' × $5 = $' + price.additional * pricing.binPrice / 100;
+        document.getElementById('plan-note').textContent = service.included === null ?
+          'Weekly valet and monthly washing at a flat rate per property.' :
+          service.included + (service.included === 1 ? ' bin' : ' bins') + ' included per property. Add $5/month for each extra bin.';
+        document.getElementById('plan-quote').textContent = cost + '/month' +
+          (price.additional ? ' · Extra bins included in total (' + extra + ')' : '') + ' · $0 at signup';
+        document.getElementById('consent-summary').textContent = service.name + ' · ' + cost + '/month';
+        document.getElementById('summary-plan').textContent = service.name + ' · $' + service.base / 100 + ' each';
+        document.getElementById('summary-extra').textContent = extra;
+        document.getElementById('extra-row').style.display = service.included === null ? 'none' : '';
         summaryCount.textContent = String(count);
-        summaryTotal.textContent = '$' + total + '/month';
-        consentAmount.textContent = count > 1 ? '$' + total + ' total for ' + count + ' properties' : '$' + total;
+        summaryTotal.textContent = cost + '/month';
+        consentAmount.textContent = cost;
+        setTicket('plan', service.name, false);
+        ticket.querySelectorAll('[data-includes]').forEach(function (item) {
+          item.hidden = plan.value !== 'combo' && item.dataset.includes !== plan.value;
+        });
       }
 
       function validateProperties() {
@@ -2399,13 +2622,13 @@
             setChoiceError(name, '');
           });
 
-          if (!value('address' + sfx)) {
-            setError('address' + sfx, 'Required.');
+          if (value('address' + sfx).length < 5) {
+            setError('address' + sfx, 'Enter the full service address.');
             ok = false;
           }
           var bins = Number(value('number_of_bins' + sfx));
-          if (!bins || bins < 1) {
-            setError('number_of_bins' + sfx, 'Enter at least 1 bin.');
+          if (!Number.isInteger(bins) || bins < 1 || bins > 30) {
+            setError('number_of_bins' + sfx, 'Enter 1 to 30 bins.');
             ok = false;
           }
           if (!checkedValue('trash_pickup_day' + sfx)) {
@@ -2427,7 +2650,7 @@
 
       function validateContact() {
         var ok = true;
-        ['name', 'phone', 'email'].forEach(function (name) {
+        ['first_name', 'last_name', 'phone', 'email'].forEach(function (name) {
           setError(name, '');
           if (!value(name)) {
             setError(name, 'Required.');
@@ -2438,41 +2661,18 @@
           setError('email', 'Enter a valid email address.');
           ok = false;
         }
+        if (!/^[\d()+. -]+$/.test(value('phone')) || !/^\d{7,15}$/.test(value('phone').replace(/\D/g, ''))) {
+          setError('phone', 'Enter a valid phone number.');
+          ok = false;
+        }
+        if (!byName('billing_consent').checked) {
+          setError('billing_consent', 'Please authorize monthly billing to continue.');
+          ok = false;
+        }
         return ok;
       }
 
-      function validatePayment() {
-        var ok = true;
-        ['name_on_card', 'billing_zip', 'billing_consent'].forEach(function (name) {
-          setError(name, '');
-        });
-        ['number', 'expiry', 'cvc'].forEach(function (key) {
-          setCardError(key, '');
-        });
-        ['name_on_card', 'billing_zip'].forEach(function (name) {
-          if (!value(name)) {
-            setError(name, 'Required.');
-            ok = false;
-          }
-        });
-        if (!byName('billing_consent').checked) {
-          setError('billing_consent', 'You must authorize stored monthly billing to continue.');
-          ok = false;
-        }
-        if (!cardState.number.complete) {
-          setCardError('number', 'Enter your card number.');
-          ok = false;
-        }
-        if (!cardState.expiry.complete) {
-          setCardError('expiry', 'Enter the expiration date.');
-          ok = false;
-        }
-        if (!cardState.cvc.complete) {
-          setCardError('cvc', 'Enter the CVC.');
-          ok = false;
-        }
-        return ok;
-      }
+      function validatePayment() { return !!elements; }
 
       var STEP_VALIDATORS = {1: validateProperties, 2: validateContact, 3: validatePayment};
 
@@ -2505,12 +2705,13 @@
         };
       }
 
-      function payload(paymentMethodId) {
+      function payload() {
         var all = blocks();
         var primary = propertyData(all[0]);
         return {
           customer_type: checkedValue('customer_type'),
-          name: value('name'),
+          first_name: value('first_name'), last_name: value('last_name'),
+          plan: plan.value, monthly_cents: estimate().total,
           company_name: value('company_name'),
           address: primary.address,
           phone: value('phone'),
@@ -2522,27 +2723,10 @@
           recycling_pickup_day: primary.recycling_pickup_day,
           recycling_next_pickup: primary.recycling_next_pickup,
           additional_properties: all.slice(1).map(propertyData),
-          name_on_card: value('name_on_card'),
-          billing_zip: value('billing_zip'),
           billing_consent: byName('billing_consent').checked,
-          payment_method_id: paymentMethodId,
           submission_id: submissionId,
           source: 'yourtrashdayteam-home'
         };
-      }
-
-      function mountCardElement(element, selector, key) {
-        element.mount(selector);
-        element.on('change', function (event) {
-          cardState[key].complete = event.complete;
-          setCardError(key, event.error ? event.error.message : '');
-        });
-        element.on('focus', function () {
-          document.querySelector(selector).classList.add('stripe-focus');
-        });
-        element.on('blur', function () {
-          document.querySelector(selector).classList.remove('stripe-focus');
-        });
       }
 
       var stripeJsPromise;
@@ -2560,58 +2744,55 @@
         return stripeJsPromise;
       }
 
-      async function initStripe() {
-        try {
-          await loadStripeJs();
-          var res = await fetch('/.netlify/functions/partner-config');
-          var cfg = await res.json();
-          if (!cfg.stripe_publishable_key) {
-            showStatus('error', 'Stripe is not configured yet. Please call 843-955-3132 to start service.');
-            submitBtn.disabled = true;
-            return;
-          }
-          stripe = Stripe(cfg.stripe_publishable_key);
-          var elements = stripe.elements({
-            fonts: [{cssSrc: 'https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&display=swap'}],
-            appearance: {
-              theme: 'stripe',
-              variables: {
-                colorPrimary: '#2c8a53',
-                colorText: '#232c3d',
-                colorDanger: '#a13226',
-                borderRadius: '12px',
-                fontFamily: '"Public Sans", Arial, sans-serif'
-              }
-            }
-          });
-          var elementStyle = {
-            base: {
-              fontFamily: '"Public Sans", Arial, sans-serif',
-              fontSize: '17px',
-              color: '#232c3d',
-              '::placeholder': {color: '#7c8494'}
-            },
-            invalid: {color: '#a13226'}
-          };
-          cardNumber = elements.create('cardNumber', {showIcon: true, style: elementStyle});
-          cardExpiry = elements.create('cardExpiry', {style: elementStyle});
-          cardCvc = elements.create('cardCvc', {style: elementStyle});
-          mountCardsIfVisible();
-        } catch (err) {
-          showStatus('error', 'Payment setup is unavailable. Please call 843-955-3132 to start service.');
-          submitBtn.disabled = true;
-        }
+      async function postSignup(data) {
+        var response = await fetch('/.netlify/functions/partner-signup', {
+          method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(data)
+        });
+        var reply = await response.json();
+        if (!response.ok) throw new Error(reply.error || 'Please retry or call 843-955-3132.');
+        return reply;
       }
 
-      // Stripe Elements mount only once the card step is on screen so their
-      // iframes size correctly (they are created early, mounted on step 3).
-      var cardsMounted = false;
-      function mountCardsIfVisible() {
-        if (cardsMounted || !cardNumber || currentStep !== 3) return;
-        cardsMounted = true;
-        mountCardElement(cardNumber, '#card-number-element', 'number');
-        mountCardElement(cardExpiry, '#card-expiry-element', 'expiry');
-        mountCardElement(cardCvc, '#card-cvc-element', 'cvc');
+      async function showPayment() {
+        var attempt = ++generation;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Loading secure card…';
+        try {
+          await loadStripeJs();
+          if (!stripe) {
+            var res = await fetch('/.netlify/functions/partner-config');
+            var cfg = await res.json();
+            if (!cfg.stripe_publishable_key) throw new Error('Please call 843-955-3132 to start service.');
+            stripe = Stripe(cfg.stripe_publishable_key);
+          }
+          if (generation !== attempt) return;
+          var data = payload();
+          preparedBody = JSON.stringify(data);
+          var reply = await postSignup(data);
+          if (attempt !== generation) return;
+          if (reply.success) return showDone();
+          elements = stripe.elements({
+            clientSecret: reply.client_secret,
+            appearance: { theme: 'stripe', variables: {
+              colorPrimary: '#2c8a53', colorText: '#232c3d', borderRadius: '12px', fontSizeBase: '17px'
+            }}
+          });
+          payment = elements.create('payment');
+          payment.on('ready', function () {
+            if (attempt !== generation) return;
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Submit For Approval';
+          });
+          payment.on('loaderror', function () {
+            showStatus('error', 'Could not load the card form. Please call 843-955-3132.');
+          });
+          payment.mount('#payment-element');
+        } catch (error) {
+          if (generation !== attempt) return;
+          stripeJsPromise = null;
+          submitBtn.textContent = 'Card unavailable';
+          showStatus('error', (error.message || 'Card form unavailable.') + ' Go back to retry or call 843-955-3132.');
+        }
       }
 
       // ---------- Stepped signup ----------
@@ -2645,7 +2826,13 @@
           dot.classList.toggle('is-done', i + 1 < n);
           if (i + 1 === n) dot.setAttribute('aria-current', 'step'); else dot.removeAttribute('aria-current');
         });
-        if (n === 3) { ensureStripe(); mountCardsIfVisible(); }
+        if (n === 3) showPayment();
+        else {
+          generation++;
+          if (payment) payment.destroy();
+          payment = elements = null;
+          clearStatus();
+        }
         if (opts && opts.silent) return;
         var top = form.getBoundingClientRect().top;
         if (top < 0 || top > window.innerHeight * 0.5) {
@@ -2657,12 +2844,18 @@
 
       form.addEventListener('click', function (event) {
         var nav = event.target.closest('[data-go]');
-        if (!nav) return;
+        if (!nav || submitting || ticketFrozen) return;
         var target = Number(nav.getAttribute('data-go'));
         if (target > currentStep) {
           clearStatus();
           if (!STEP_VALIDATORS[currentStep]()) { focusFirstError(currentStep); return; }
-          if (currentStep === 2) captureLead();
+          if (currentStep === 2) {
+            if (preparedBody && preparedBody !== JSON.stringify(payload())) {
+              submissionId = createSubmissionId();
+              preparedBody = pendingSetup = null;
+            }
+            captureLead();
+          }
         }
         goToStep(target);
       });
@@ -2678,7 +2871,7 @@
         var lead = {
           lead_id: submissionId,
           customer_type: checkedValue('customer_type'),
-          name: value('name'),
+          name: value('first_name') + ' ' + value('last_name'),
           company_name: value('company_name'),
           phone: value('phone'),
           email: value('email'),
@@ -2736,6 +2929,7 @@
 
       function renderTicket() {
         if (!ticket || ticketFrozen) return;
+        updateTotals();
         var all = blocks();
         var first = propertyData(all[0]);
         var addr = first.address;
@@ -2751,11 +2945,11 @@
         var count = all.length;
         ticket.querySelector('[data-t-row="props"]').hidden = count < 2;
         setTicket('props', String(count), false);
-        setTicket('total', '$' + monthlyTotal(), false);
+        setTicket('total', '$' + (estimate().total / 100), false);
 
         var route = ticket.querySelector('[data-role="ticket-route"]');
         var list = ticket.querySelector('[data-role="ticket-days"]');
-        if (day) {
+        if (day && plan.value !== 'wash') {
           var key = day + '|' + new Date().toDateString();
           if (list.getAttribute('data-key') !== key) {
             list.setAttribute('data-key', key);
@@ -2772,7 +2966,7 @@
           var bits = [];
           if (day) bits.push('Every ' + SHORT[day]);
           if (bins > 0) bits.push(bins + (bins === 1 ? ' bin' : ' bins'));
-          bits.push('$' + monthlyTotal() + '/month');
+          bits.push('$' + (estimate().total / 100) + '/month');
           bits.push('$0 today');
           ticketStrip.textContent = bits.join(' \u00b7 ');
         }
@@ -2784,6 +2978,7 @@
       function clearFixedError(event) {
         var t = event.target;
         if (!t.name) return;
+        if (t.name !== 'billing_consent' && currentStep !== 3) byName('billing_consent').checked = false;
         if (t.type === 'radio') { setChoiceError(t.name, ''); return; }
         if (t.type === 'checkbox' ? t.checked : t.value.trim()) setError(t.name, '');
       }
@@ -2791,9 +2986,6 @@
       form.addEventListener('change', clearFixedError);
       form.addEventListener('input', renderTicket);
       form.addEventListener('change', renderTicket);
-      form.addEventListener('input', function (event) {
-        if (event.target.name && event.target.name.lastIndexOf('number_of_bins', 0) === 0) updateTotals();
-      });
 
       propertiesEl.addEventListener('change', function (event) {
         if (event.target.name && event.target.name.lastIndexOf('recycling_frequency', 0) === 0) {
@@ -2804,6 +2996,7 @@
       propertiesEl.addEventListener('click', function (event) {
         var removeBtn = event.target.closest('.remove-property');
         if (removeBtn) {
+          byName('billing_consent').checked = false;
           removeBtn.closest('.property-block').remove();
           renumber();
           updateTotals();
@@ -2812,6 +3005,8 @@
       });
 
       addPropertyBtn.addEventListener('click', function () {
+        if (blocks().length >= 20) return showStatus('error', 'For more than 20 properties, call 843-955-3132.');
+        byName('billing_consent').checked = false;
         propertyCounter += 1;
         propertiesEl.insertAdjacentHTML('beforeend', propertyBlockHtml(propertyCounter));
         var block = propertiesEl.lastElementChild;
@@ -2837,109 +3032,63 @@
           if (next) next.click();
           return;
         }
-        if (!stripe || !cardNumber) {
-          showStatus('error', 'Payment setup is still loading. Please try again in a moment.');
+        if (submitting || ticketFrozen || submitBtn.disabled || !validateForm()) return;
+        if (JSON.stringify(payload()) !== preparedBody) {
+          goToStep(1);
+          showStatus('error', 'Please review your changes before submitting.');
+          byName('billing_consent').checked = false;
           return;
         }
-        if (!validateForm()) return;
-
+        submitting = true;
         submitBtn.disabled = true;
-        submitBtn.textContent = 'Submitting...';
+        submitBtn.textContent = 'Submitting…';
         clearStatus();
-
         try {
-          if (!pendingPaymentMethodId) {
-            var result = await stripe.createPaymentMethod({
-              type: 'card',
-              card: cardNumber,
-              billing_details: {
-                name: value('name_on_card'),
-                email: value('email'),
-                phone: value('phone'),
-                address: {postal_code: value('billing_zip')}
-              }
+          if (!pendingSetup) {
+            var result = await stripe.confirmSetup({
+              elements: elements,
+              confirmParams: { return_url: location.origin + '/#signup' },
+              redirect: 'if_required'
             });
-
-            if (result.error) {
-              setCardError('number', result.error.message || 'Card could not be saved.');
-              showStatus('error', result.error.message || 'Card could not be saved.');
-              submitBtn.disabled = false;
-              submitBtn.textContent = 'Submit For Approval';
-              return;
-            }
-            pendingPaymentMethodId = result.paymentMethod.id;
+            if (result.error) throw new Error(result.error.message);
+            if (result.setupIntent.status !== 'succeeded') throw new Error('Card verification did not finish. Please try again.');
+            pendingSetup = result.setupIntent.id;
           }
-
-          var response = await fetch('/.netlify/functions/partner-signup', {
-            method: 'POST',
-            headers: {'Content-Type': 'application/json'},
-            body: JSON.stringify(payload(pendingPaymentMethodId))
-          });
-          var data = await response.json();
-          if (!response.ok || !data.success) {
-            if (response.status === 402) pendingPaymentMethodId = '';
-            throw new Error(data.error || 'Submission failed. Please call 843-955-3132.');
-          }
-
-          ticketFrozen = true;
-          if (ticket) ticket.classList.add('is-done');
-          form.reset();
-          blocks().slice(1).forEach(function (block) { block.remove(); });
-          renumber();
-          updateTotals();
-          blocks().forEach(toggleRecycling);
-          submissionId = createSubmissionId();
-          pendingPaymentMethodId = '';
-          showStatus('success', 'Thanks. Your account was submitted for approval. We will review the address, confirm details, and contact you shortly.');
-          submitBtn.textContent = 'Submitted';
-          form.classList.add('is-done');
-          if (doneEl) {
-            doneEl.hidden = false;
-            var doneHeading = doneEl.querySelector('h3');
-            form.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'start'});
-            if (doneHeading) doneHeading.focus({preventScroll: true});
-          }
+          await postSignup({action: 'complete', setup_id: pendingSetup, submission_id: submissionId});
+          showDone();
         } catch (err) {
-          showStatus('error', err.message || 'Something went wrong. Please call 843-955-3132.');
+          showStatus('error', err.message || 'Please retry or call 843-955-3132.');
           submitBtn.disabled = false;
-          submitBtn.textContent = 'Submit For Approval';
+          submitBtn.textContent = pendingSetup ? 'Check submission' : 'Submit For Approval';
+        } finally {
+          submitting = false;
         }
       });
 
-      // Defer Stripe.js: load only when the user nears or focuses the signup form.
-      var stripeInitStarted = false;
-      function ensureStripe() {
-        if (stripeInitStarted) return;
-        stripeInitStarted = true;
-        initStripe();
+      function showDone() {
+        ticketFrozen = true;
+        if (ticket) ticket.classList.add('is-done');
+        if (payment) payment.destroy();
+        form.reset();
+        form.classList.add('is-done');
+        doneEl.hidden = false;
+        showStatus('success', 'Stripe saved your card. No payment was processed. We’ll email you about your service area review.');
+        form.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'start'});
+        doneEl.querySelector('h3').focus({preventScroll: true});
       }
-      var signupSection = document.getElementById('signup') || form;
-      if ('IntersectionObserver' in window && signupSection) {
-        var stripeIo = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) { ensureStripe(); stripeIo.disconnect(); }
-          });
-        }, {rootMargin: '400px 0px'});
-        stripeIo.observe(signupSection);
-      } else {
-        ensureStripe();
-      }
-      form.addEventListener('focusin', ensureStripe, {once: true});
     })();
   </script>
   <script>
-    // Hero price builder: bins -> price; trash day and town go into the summary,
-    // the text-message quote, and (on "Book Now") step 1 of the signup form.
+    // The quote and the signup use the same pricing module as the server.
     (function () {
-      // Prices come from window.YTDT_PRICING (the table at the top of the page).
-      var PRICING = window.YTDT_PRICING;
+      var pricing = window.TrashPricing;
       var QUOTE_PHONE = '+18439553132'; // 843-955-3132
 
       var quote = document.querySelector('[data-quote]');
       if (!quote) return;
       function $(sel) { return quote.querySelector(sel); }
       var amountEl = $('[data-quote-amount]');
-      var perEl = $('[data-quote-per]');
+      var ruleEl = $('[data-quote-rule]');
       var mathEl = $('[data-quote-math]');
       var binsEl = $('[data-quote-bins]');
       var dayRow = $('[data-quote-day-row]');
@@ -2948,45 +3097,48 @@
       var townEl = $('[data-quote-town]');
       var areaEl = $('[data-quote-area]');
       var smsEl = $('[data-quote-sms]');
-      var bookEl = $('[data-quote-book]');
       var townIn = document.getElementById('pb-town');
       var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      function money(n) { return '$' + n; }
+      function money(cents) { return '$' + cents / 100; }
 
       function state() {
         var binsIn = quote.querySelector('input[name="quote_bins"]:checked');
         var dayIn = quote.querySelector('input[name="quote_day"]:checked');
         var bins = binsIn ? Number(binsIn.value) : 1;
-        var plus = bins >= 4; // the "4+" chip: price shown for 4 bins, with a "+"
+        var plan = $('input[name="quote_plan"]:checked').value;
+        var service = pricing.plans[plan];
+        var cost = pricing.quote(plan, [bins]);
+        var plus = bins === 4;
         return {
           bins: bins,
           plus: plus,
           binText: plus ? '4+ bins' : bins + ' bin' + (bins > 1 ? 's' : ''),
-          extra: Math.max(0, bins - PRICING.includedBins),
-          total: window.ytdtPropertyPrice(bins),
+          service: service,
+          extra: cost.additional,
+          total: cost.total,
           day: dayIn ? dayIn.value : '',
           town: townIn.value
         };
       }
 
-      function priceText(q) { return money(q.total) + (q.plus ? '+' : ''); }
+      function priceText(q) { return money(q.total) + (q.plus && q.extra ? '+' : ''); }
 
       function mathText(q) {
-        var base = money(PRICING.basePerProperty) + ' base';
-        if (!q.extra) return base + ' \u00b7 ' + (q.bins === 1 ? 'your 1 bin is covered' : 'both bins covered');
-        var text = base + ' + ' + money(PRICING.perExtraBin) + ' \u00d7 ' + q.extra + ' extra bin' + (q.extra > 1 ? 's' : '');
-        if (q.plus) text += ' \u00b7 +' + money(PRICING.perExtraBin) + ' for each bin after 4';
-        return text;
+        if (q.service.included === null) return 'Weekly valet and monthly washing';
+        var base = money(q.service.base) + ' base';
+        if (!q.extra) return base + ' · ' + (q.bins === 1 ? '1 bin covered' : 'both bins covered');
+        var text = base + ' + ' + money(pricing.binPrice) + ' × ' + q.extra + ' extra bin' + (q.extra > 1 ? 's' : '');
+        return text + (q.plus ? ' · Enter your exact count at signup.' : '');
       }
 
       function smsBody(q) {
-        var msg = "Hi! I'd like weekly bin valet + monthly bin washing for " + q.binText;
+        var msg = "Hi! I'd like " + q.service.name + " for " + q.binText;
         if (q.town && q.town !== 'other') msg += ' in ' + q.town;
         msg += '.';
         if (q.town === 'other') msg += " I'm not in one of your listed areas. Can you service my address?";
         if (q.day === 'Not sure') msg += " I'm not sure what our trash day is.";
         else if (q.day) msg += ' Our trash day is ' + q.day + '.';
-        msg += ' (' + priceText(q) + ' per ' + PRICING.period + ')';
+        msg += ' (' + priceText(q) + ' per month)';
         return msg;
       }
 
@@ -2995,7 +3147,9 @@
         var price = priceText(q);
         var changed = amountEl.textContent !== price;
         amountEl.textContent = price;
-        perEl.textContent = '/ ' + PRICING.period;
+        ruleEl.textContent = q.service.name + ' · ' + (q.service.included === null
+          ? 'flat rate per property'
+          : q.service.included + (q.service.included === 1 ? ' bin' : ' bins') + ' included, ' + money(pricing.binPrice) + ' per extra bin');
         mathEl.textContent = mathText(q);
         binsEl.textContent = q.bins >= 4 ? '4+' : String(q.bins);
         if (changed && !reduce) {
@@ -3020,31 +3174,8 @@
 
       quote.addEventListener('change', render);
 
-      // "Book Now": carry bins + trash day into step 1 of the signup form, then let
-      // the #signup link scroll there as usual.
-      bookEl.addEventListener('click', function () {
-        var q = state();
-        var formBins = document.getElementById('number_of_bins');
-        if (formBins) {
-          var current = Number(formBins.value);
-          if (q.bins < 4) formBins.value = String(q.bins);
-          else if (!current || current < 4) formBins.value = '4';
-          formBins.dispatchEvent(new Event('input', {bubbles: true}));
-          formBins.dispatchEvent(new Event('change', {bubbles: true}));
-        }
-        if (q.day && q.day !== 'Not sure') {
-          var radio = document.querySelector('#signup-form input[name="trash_pickup_day"][value="' + q.day + '"]');
-          if (radio) {
-            radio.checked = true;
-            radio.dispatchEvent(new Event('change', {bubbles: true}));
-          }
-        }
-        var address = document.getElementById('address');
-        if (address && !address.value.trim()) {
-          setTimeout(function () { address.focus({preventScroll: true}); }, reduce ? 0 : 600);
-        }
-      });
-
+      var selected = document.getElementById('plan').value;
+      $('input[name="quote_plan"][value="' + selected + '"]').checked = true;
       render();
     })();
   </script>
@@ -3178,7 +3309,9 @@
       }
       document.addEventListener('change', function (event) {
         var name = event.target && event.target.name;
-        if ((name === 'quote_day' || name === 'trash_pickup_day') && event.target.checked) applyDay(event.target.value === 'Not sure' ? '' : event.target.value);
+        if ((name === 'quote_day' || name === 'trash_pickup_day') && event.target.checked) {
+          applyDay(event.target.value === 'Not sure' ? '' : event.target.value);
+        }
       });
     })();
   </script>

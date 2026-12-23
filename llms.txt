@@ -1,6 +1,6 @@
 # Your Trash Day Team
 
-> Your Trash Day Team is a combined trash-bin service in the Charleston, South Carolina area, offered together by two established local companies: Trash Day Made Easy (weekly bin roll-out and roll-in valet) and The Bin Boy (monthly bin washing). One monthly price covers both services.
+> Your Trash Day Team is a choice of trash-bin services in the Charleston, South Carolina area, offered together by two established local companies: Trash Day Made Easy (weekly bin roll-out and roll-in valet) and The Bin Boy (monthly bin washing). Choose either service or both.
 
 ## What the service includes
 - Weekly bin roll-out and roll-in, handled by Trash Day Made Easy: bins are pulled to the curb before pickup and returned after collection.
@@ -8,9 +8,11 @@
 - Available for residential homeowners and renters, businesses, and property management companies (multiple properties supported).
 
 ## Pricing
-- $70 per month per property, covering both the weekly valet and the monthly wash, with 2 bins included.
-- Each additional bin is $5 per month.
-- No charge at signup; the card is stored securely with Stripe and billed on the 1st of each month after the account is approved.
+- Monthly Trash Bin Washing costs $25/month per property for one bin.
+- Weekly Trash Valet costs $49/month per property for two bins.
+- Each additional bin costs $5/month on either standalone plan.
+- Combo Service includes weekly valet and monthly washing for a flat $70/month per property.
+- Stripe saves the card without a charge at signup. Monthly billing starts on the approved service date.
 - No long-term contract; pause or cancel anytime.
 
 ## Service area

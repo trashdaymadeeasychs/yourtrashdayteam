@@ -1,30 +1,23 @@
 'use strict';
 
-// Your Trash Day Team pricing, as billed. Must match the PRICING TABLE at the top of
-// index.html (window.YTDT_PRICING) and the prices written in the site copy
-// (index.html, /faq/, the service pages, llms.txt).
-const PRICING = Object.freeze({
-  basePerProperty: 70, // dollars per month per property: weekly valet + monthly wash
-  includedBins: 2,     // bins covered by the base price
-  perExtraBin: 5       // dollars per month for each bin beyond includedBins
-});
+const { quote } = require('../../../assets/js/plans');
 
-// Monthly price in dollars for one property with this many bins.
-// A missing or invalid count is priced as 1 bin (the base price).
-function propertyMonthlyPrice(bins) {
-  let n = Number.parseInt(bins, 10);
-  if (!(n >= 1)) n = 1;
-  return PRICING.basePerProperty + Math.max(0, n - PRICING.includedBins) * PRICING.perExtraBin;
+// Save each address's price at enrollment, so notifications don't need to
+// recalculate historical orders or assume extra bins are pooled across homes.
+function priceProperties(plan, properties) {
+  return properties.map(property => {
+    const { total, additional } = quote(plan, [property.number_of_bins]);
+    return { ...property, monthly_cents: total, additional_bins: additional };
+  });
 }
 
-// e.g. "$75/month (3 bins: $70 base + $5 x 1 extra bin)"
-function describePropertyPrice(bins) {
-  const n = Math.max(1, Number.parseInt(bins, 10) || 1);
-  const extra = Math.max(0, n - PRICING.includedBins);
-  const detail = extra
-    ? '$' + PRICING.basePerProperty + ' base + $' + PRICING.perExtraBin + ' x ' + extra + ' extra bin' + (extra > 1 ? 's' : '')
-    : PRICING.includedBins + ' bins included';
-  return '$' + propertyMonthlyPrice(n) + '/month (' + n + ' bin' + (n > 1 ? 's' : '') + ': ' + detail + ')';
+function describePropertyPrice(property) {
+  const count = property.number_of_bins;
+  const label = count + (count === 1 ? ' bin' : ' bins');
+  if (!Number.isInteger(property.monthly_cents)) return label; // Existing enrollments.
+  const extra = property.additional_bins;
+  const detail = extra ? ' (' + extra + ' additional)' : '';
+  return label + detail + ' · $' + property.monthly_cents / 100 + '/month';
 }
 
-module.exports = { PRICING, propertyMonthlyPrice, describePropertyPrice };
+module.exports = { priceProperties, describePropertyPrice };

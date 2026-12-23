@@ -8,7 +8,9 @@ const {
   notificationConfig,
   sendSignupNotification
 } = require('../netlify/functions/_shared/signup-notification');
-const { handler, _test } = require('../netlify/functions/partner-signup');
+const { handler } = require('../netlify/functions/partner-signup');
+const { normalize } = require('../netlify/functions/_shared/enrollment');
+const { compose } = require('../netlify/functions/_shared/mail');
 
 function response(statusCode, payload) {
   return new Response(JSON.stringify(payload), {
@@ -146,27 +148,21 @@ test('partner-signup rejects non-JSON and invalid requests before external servi
 
 test('partner-signup validation accepts the browser payload field names', () => {
   const valid = {
-    name: 'Test Customer',
+    first_name: 'Test', last_name: 'Customer', plan: 'wash', monthly_cents: 2500,
     address: '123 Test Street',
     phone: '843-555-0100',
     email: 'customer@example.com',
     number_of_bins: '1',
     trash_pickup_day: 'Monday',
     recycling_frequency: 'No Recycling',
-    name_on_card: 'Test Customer',
-    billing_zip: '29401',
     billing_consent: true,
-    payment_method_id: 'pm_test_only',
     submission_id: '44444444-4444-4444-8444-444444444444',
     additional_properties: []
   };
 
-  assert.equal(_test.validate(valid), '');
-  assert.equal(_test.validate({ ...valid, email: 'invalid' }), 'Invalid email address.');
-  assert.equal(
-    _test.validate({ ...valid, submission_id: 'invalid' }),
-    'Invalid submission identifier.'
-  );
+  assert.equal(normalize(valid).monthly_cents, 2500);
+  assert.throws(() => normalize({ ...valid, email: 'invalid' }), /Invalid email address/);
+  assert.throws(() => normalize({ ...valid, submission_id: 'invalid' }), /Invalid submission identifier/);
 });
 
 test('legacy autofilled honeypot does not bypass normal validation', async () => {
@@ -182,14 +178,14 @@ test('legacy autofilled honeypot does not bypass normal validation', async () =>
 });
 
 test('signup email HTML escapes all submitted content', () => {
-  const html = _test.emailHtml({
-    name: '<script>alert(1)</script>',
+  const { html } = compose({
+    plan: 'wash', monthly_cents: 2500, last_name: 'Example',
+    first_name: '<script>alert(1)</script>',
     customer_type: 'Business',
     company_name: 'A & B',
     phone: '555-0100',
     email: 'visitor@example.com',
-    card_brand: 'visa',
-    card_last4: '4242',
+    properties: [{
     address: '<img src=x onerror=alert(1)>',
     number_of_bins: 1,
     trash_pickup_day: 'Monday',
@@ -197,7 +193,8 @@ test('signup email HTML escapes all submitted content', () => {
     recycling_pickup_day: '',
     recycling_next_pickup: '',
     notes: '"quoted"'
-  }, []);
+    }]
+  }, {kind:'review'}, {mail:{recipients:['team@example.com']}, site:'https://example.com'});
 
   assert.equal(html.includes('<script>alert(1)</script>'), false);
   assert.equal(html.includes('<img src=x onerror=alert(1)>'), false);

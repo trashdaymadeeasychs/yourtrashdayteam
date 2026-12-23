@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Service area review | Your Trash Day Team</title>
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261031">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Public+Sans:wght@400;600;700&display=swap">
+  <style>
+    header { background: var(--navy); color: var(--on-navy); padding: 24px 0; }
+    header strong { font: 800 1.25rem var(--display); }
+    main { padding-block: 48px; }
+    h1 { font-size: clamp(2rem,5vw,3.25rem); line-height: 1; }
+    h2 { font-size: 1.6rem; margin: 0; line-height: 1.15; }
+    .bar, .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .bar { justify-content: space-between; }
+    label { display: grid; gap: 6px; font-weight: 600; font-size: .9375rem; }
+    form, article { margin: 18px 0; padding: clamp(18px,3vw,32px); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow-wrap: anywhere; }
+    form { max-width: 30rem; }
+    input, textarea, button { min-width: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--card); padding: 10px 16px; min-height: 46px; font-size: 1rem; color: var(--navy); }
+    button { cursor: pointer; font-weight: 700; border-radius: 24px; }
+    button:hover { border-color: var(--green-press); }
+    button[disabled] { opacity: .5; cursor: default; }
+    .status { padding: 4px 12px; font-size: .875rem; font-weight: 700; color: var(--navy); border-radius: 20px; background: var(--gold); }
+    .error, .decline { color: var(--danger); }
+    .details { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit,minmax(min(250px,100%),1fr)); border-block: 1px dashed var(--line); padding-block: 16px; margin-block: 16px; }
+    p { margin: 8px 0; font-size: 1rem; }
+    .actions { margin-top: 20px; align-items: flex-end; }
+    .muted { color: var(--muted); font-size: .9375rem; }
+    #message { position: sticky; top: 0; background: var(--paper); z-index: 1; }
+    #message:not(:empty) { padding: 12px 0; }
+    [hidden] { display: none !important; }
+  </style>
+  <script src="/assets/js/plans.js?v=1" defer></script>
+  <script src="/admin/review.js" defer></script>
+</head>
+<body>
+  <header><div class="container bar"><strong>Your Trash Day Team</strong><button id="logout" hidden>Sign out</button></div></header>
+  <main class="container">
+    <h1>Service area review</h1>
+    <form id="login" method="post">
+      <label>Admin email<input id="email" type="email" autocomplete="email" required></label>
+      <label id="challenge" hidden>Sign-in code<input id="code" inputmode="numeric" pattern="[0-9]{8}" autocomplete="one-time-code"></label>
+      <div class="actions"><button class="btn" id="sign-in">Email a code</button><button type="reset" id="restart" hidden>Start over</button></div>
+    </form>
+    <div id="message" role="status"></div>
+    <div id="dashboard" hidden>
+      <div class="bar"><strong id="mode"></strong><div class="actions"><a href="/admin/" id="all">All enrollments</a><button id="reload">Refresh</button></div></div>
+      <p>Verify every address before approval. Activation starts monthly billing on the confirmed date, in Charleston time.</p>
+      <div id="entries"></div>
+      <div class="actions"><button id="previous">Previous</button><button id="next">Next</button></div>
+    </div>
+  </main>
+</body>
+</html>
